@@ -1,26 +1,25 @@
 <div align="center">
 
-  <img src="../assets/upc-logo.png" alt="UPC Logo" width="80"/>
+  <img src="../assets/upc-logo.png" alt="UPC Logo" width="120"/>
 
   <br><br>
 
   <h3><strong>Universidad Peruana de Ciencias Aplicadas</strong></h3>
-  <p><strong>Facultad de Ingeniería</strong></p>
   <p><strong>Carrera de Ingeniería de Software</strong></p>
-  <p><strong>Ciclo 2026-20</strong></p>
 
   <br>
 
-  <p><strong>Curso:</strong> 1ASI0729 - Desarrollo de Aplicaciones Open Source</p>
-  <p><strong>NRC:</strong> 7750</p>
+  <p><strong>1ASI0729</strong><br>Desarrollo de Aplicaciones Open Source</p>
 
-  <p><strong>Docente:</strong><br>Bautista Ubillús, Efraín Ricardo</p>
+  <p><strong>NRC</strong><br>7750</p>
 
-  <h2><strong>Informe de Trabajo Final</strong></h2>
+  <h2><strong>Informe del Trabajo Final</strong></h2>
 
-  <p><strong>Startup:</strong><br>PeruTech</p>
+  <p><strong>Docente</strong><br>Bautista Ubillús, Efraín Ricardo</p>
 
-  <p><strong>Producto:</strong><br>Preciazo</p>
+  <p><strong>Equipo</strong><br>PeruTech</p>
+
+  <p><strong>Proyecto</strong><br>Preciazo</p>
 
   <br>
 
@@ -59,7 +58,7 @@
 
   <br><br>
 
-  <p><strong>Noviembre 2026</strong></p>
+  <p><strong>Período 202620</strong><br><strong>Noviembre 2026</strong></p>
 
 </div>
 
