@@ -88,6 +88,7 @@
 | **2.5** | 14/11/2026 | Miranda Romero, Sergio Luis | Actualización y sincronización final del tablero Kanban del Sprint 3 en Trello y trazabilidad de historias de usuario. |
 | **2.6** | 14/11/2026 | Casós Torre, Miguel André | Refinamiento de la arquitectura orientada al dominio (DDD), diagramas C4 y documentación de contratos OpenAPI de servicios. |
 | **3.0** | 26/11/2026 | Casós Torre, Miguel André | Subsanación integral de observaciones de AV2 y consolidación de TB2 (Sprint 4): orden oficial de Carátula, Hypothesis Statements en español, C4 con contenedor Web Application y 7 diagramas de componentes por Bounded Context, Sprint Goals de negocio en formato Scrum.org, Sprint Backlogs con tareas de 4–8 h, sección Video About-the-Team y Anexos con usuarios de prueba por segmento y Videos de Exposiciones. |
+| **3.1** | 29/11/2026 | Casós Torre, Miguel André | Cierre final de TB2 (Release Review): incorporación de subsecciones completas `5.2.4.5`–`5.2.4.8` e índice actualizado, actualización de `Project Report Collaboration Insights` y `Student Outcome` (TB2), limpieza de fichas plantilla en `5.3.2` declarando la muestra disponible, alineación de URLs activas en Azure y conclusiones vinculadas a las hipótesis Lean UX y alcance real del MVP. |
 
 <div style="page-break-before: always;"></div>
 
@@ -104,6 +105,7 @@ Para evidenciar la participación equitativa y la trazabilidad en la redacción 
 * **Entrega AV1:** El equipo estructuró la línea base del informe distribuyendo los capítulos iniciales mediante ramas `feature/` por capítulo, definiendo el perfil de la startup, el proceso de Needfinding, el Product Backlog inicial, el diseño UX/UI y la configuración del despliegue del Sprint 1.
 * **Entrega TB1:** Se incorporó la documentación de ejecución del Sprint 2 (maquetación del Frontend Web Application e internacionalización i18n), refinando los artefactos de usuario en torno a los arquetipos del dominio y consolidando las métricas del repositorio.
 * **Entrega AV2:** Se ejecutó la subsanación integral de las observaciones de revisión técnica a lo largo de los Capítulos I al V (formato institucional, acciones ABET, jerarquización de Bounded Contexts en historias y diagramas, reformulación de Sprint Goals y estandarización terminológica), además de incorporar la documentación del Sprint 3 y el diseño de las entrevistas de validación.
+* **Entrega TB2:** Se completó la integración full-stack de los 7 Bounded Contexts (`preciazo-platform`), la modularización del cliente Angular con `ngx-translate`, `IamStore` y `ShoppingStore` (`preciazo-web-app` por `MiaCL-5` y `mcasos`), el despliegue verificado en Microsoft Azure (Landing Page, Web App y RESTful API) y la consolidación del Sprint 4 y anexos técnicos (`mcasos`, `MiaCL-5`, `sebasdev28`).
 
 A continuación, se detalla la distribución de contribuciones, mantenimiento y corrección de artefactos técnicos por cada miembro del equipo:
 
@@ -289,6 +291,15 @@ A partir del historial analítico de GitHub en la rama principal, se consolidan 
       - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
       - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
       - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](#524-sprint-4)
+      - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+      - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+      - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
+      - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
   - [5.3. Validation Interviews](#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
@@ -315,8 +326,8 @@ El curso contribuye al cumplimiento del Student Outcome ABET:
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---------------------|----------------------|--------------|
-| **Comunica oralmente con efectividad a diferentes rangos de audiencia.** | **Capillo Lema, Mía Valentina** <br> **AV1:** Entrevisté a los usuarios del Segmento 1 adaptando mis preguntas a un lenguaje sencillo, y presenté las ideas clave de mi trabajo de forma clara y directa. <br> **TB1:** Sustenté ante el docente y el equipo las decisiones de experiencia de usuario, prototipado interactivo y arquitectura de la información aplicadas a las vistas de los segmentos objetivo. <br> **AV2:** Conduje sesiones de validación de usabilidad con usuarios representativos, guiando la ejecución de flujos interactivos mediante instrucciones claras y libres de tecnicismos. <br><br> **Pardo Chumpitazi, Kevin Patrick** <br> **AV1:** Conduje las sesiones de alineamiento técnico para definir la arquitectura de GitFlow y el uso de Conventional Commits, transmitiendo de manera clara las directrices de control de versiones y estándares de documentación al equipo. <br> **TB1:** Expuse la estrategia de configuración del entorno de desarrollo, el despliegue continuo en la nube para la Landing Page y la aplicación web, y lideré la coordinación oral de los entregables del Sprint 2. <br> **AV2:** Sustenté la integración entre la aplicación frontend en Angular y los servicios RESTful en Spring Boot, comunicando la trazabilidad técnica de los repositorios y releases durante la revisión del Sprint 3. <br><br> **Becerra Durand, Sebastian Uriel** <br> **AV1:** Conduje la entrevista cualitativa a Laura Gamarra (Entrevista 2) en el Capítulo 2, adaptando el cuestionario a un lenguaje claro y recopilando de forma directa sus hábitos de compra, sensibilidad de precios y fricciones de movilidad. <br> **TB1:** Presenté en la exposición síncrona el funcionamiento de las vistas orientadas al segmento de comerciantes minoristas y la implementación del soporte de internacionalización (i18n). <br> **AV2:** Ejecuté entrevistas de validación con comerciantes locales, explicando de forma accesible el uso del módulo de inventario y ofertas relámpago para recoger retroalimentación directa. <br><br> **Casós Torre, Miguel André** <br> **AV1:** Participé en la discusión y explicación de decisiones relacionadas con el diseño y la arquitectura de Preciazo, comunicando al equipo los criterios utilizados para organizar los Bounded Contexts y representar la solución mediante diagramas técnicos. <br> **TB1:** Expliqué la evolución del modelado táctico de Domain-Driven Design y el desacoplamiento de componentes durante la sustentación de la etapa TB1. <br> **AV2:** Sustenté la arquitectura por capas de los Bounded Contexts en el servidor backend y la exposición de contratos de servicio durante la demostración técnica. <br><br> **Miranda Romero, Sergio Luis** <br> **AV1:** Participé activamente en la discusión y alineamiento en equipo sobre la presentación del proyecto, transmitiendo las ideas clave del Capítulo 3 y aportando retroalimentación para estructurar una narrativa clara y coherente para la exposición. <br> **TB1:** Expuse la priorización del Sprint Backlog 2 y demostré la navegación de las vistas del comprador independiente integradas durante el segundo sprint. <br> **AV2:** Comuniqué los resultados de las pruebas funcionales de extremo a extremo y la correspondencia de los flujos implementados frente a los criterios de aceptación en Gherkin. | **AV1:** Durante AV1, el equipo fortaleció su capacidad para comunicar ideas y decisiones del proyecto de manera clara, adaptando la explicación según el contexto y la audiencia. <br><br> **TB1:** Durante TB1, el equipo consolidó su desenvolvimiento en la sustentación oral del prototipo funcional y de la arquitectura frontend, transmitiendo tanto el valor comercial para los usuarios como los fundamentos de ingeniería aplicados en el Sprint 2. <br><br> **AV2:** Durante AV2, el equipo demostró solvencia comunicativa frente a audiencias mixtas: empleó un lenguaje empático y accesible durante las entrevistas de validación con compradores y bodegueros, y utilizó precisión técnica al sustentar la integración de los Web Services y la arquitectura DDD. |
-| **Comunica por escrito con efectividad a diferentes rangos de audiencia.** | **Capillo Lema, Mía Valentina** <br> **AV1:** Redacté el resumen de las entrevistas, estructuré la documentación técnica con diagramas de Wireflow y User Flow, y usé mensajes de Git claros para coordinar el avance del repositorio. <br> **TB1:** Documenté la evolución de los mockups de alta fidelidad y las pautas de diseño responsivo del Capítulo 4, asegurando coherencia visual en el informe técnico. <br> **AV2:** Estructuré el protocolo de tareas para las entrevistas de validación y registré los hallazgos de evaluación heurística bajo el estándar de severidad establecido. <br><br> **Pardo Chumpitazi, Kevin Patrick** <br> **AV1:** Elaboré y estandaricé las plantillas técnicas del informe, supervisando la trazabilidad de los commits, el orden formal del Registro de Versiones y la rigurosidad conceptual entre el problema del negocio y la arquitectura propuesta. <br> **TB1:** Redacté la planificación, métricas y evidencias de despliegue del Sprint 2 en el Capítulo 5, estandarizando las tablas de control de versiones y el cumplimiento de estilo del documento. <br> **AV2:** Documenté la gestión de configuración de los cuatro repositorios del proyecto, reformulé los Sprint Goals bajo el estándar de Scrum.org y consolidé la evidencia de ejecución del Sprint 3. <br><br> **Becerra Durand, Sebastian Uriel** <br> **AV1:** Redacté y documenté la bitácora y resumen de la entrevista 2 en la sección 2.2.2 del Capítulo 2, estructurando las respuestas empíricas para el análisis de requisitos del segmento de compradores. <br> **TB1:** Documenté los diccionarios de traducción i18n (inglés y español) y las evidencias de accesibilidad web (a11y) implementadas en la plataforma. <br> **AV2:** Redacté las bitácoras de las entrevistas de validación del segmento minorista en la sección 5.3.2, sintetizando las observaciones de usabilidad reportadas por los usuarios. <br><br> **Casós Torre, Miguel André** <br> **AV1:** Participé en la elaboración y revisión de documentación técnica del proyecto, incluyendo Domain-Driven Design, arquitectura C4, diagramas de clases y diseño de base de datos, procurando mantener una redacción clara y coherente entre los artefactos. <br> **TB1:** Refiné la documentación de los diagramas de clases UML y el modelo relacional por Bounded Context con identificadores `BIGINT` en el Capítulo 4. <br> **AV2:** Reorganicé la especificación arquitectónica priorizando los Bounded Contexts Core, de Soporte y Genéricos, e incorporé los diagramas C4 de componentes detallados y la documentación OpenAPI/Swagger. <br><br> **Miranda Romero, Sergio Luis** <br> **AV1:** Redacté la especificación de requisitos del Capítulo 3 (historias de usuario, Impact Mapping y Product Backlog), adaptando el lenguaje mediante el estándar Gherkin para los desarrolladores y una redacción clara orientada al negocio para los stakeholders. <br> **TB1:** Desglosé y documenté las tareas técnicas del Sprint Backlog 2 en Trello y en las tablas de seguimiento del Capítulo 5. <br> **AV2:** Reordené las User Stories y Technical Stories según la jerarquía de Bounded Contexts y documenté el desglose de tareas estimadas del Sprint Backlog 3. | **AV1:** Durante AV1, el equipo aplicó comunicación escrita para documentar requisitos, decisiones de diseño y arquitectura, manteniendo consistencia entre el informe y los artefactos técnicos desarrollados. <br><br> **TB1:** Durante TB1, el equipo perfeccionó la trazabilidad escrita entre los artefactos de diseño UX/UI, la planificación ágil por Sprints y la evidencia de commits bajo Conventional Commits. <br><br> **AV2:** Durante AV2, el equipo estandarizó rigurosamente la terminología de ingeniería de software, documentó contratos de API RESTful con OpenAPI para desarrolladores y redactó reportes de validación heurística comprensibles para todo tipo de stakeholders. |
+| **Comunica oralmente con efectividad a diferentes rangos de audiencia.** | **Capillo Lema, Mía Valentina** <br> **AV1:** Entrevisté a los usuarios del Segmento 1 adaptando mis preguntas a un lenguaje sencillo, y presenté las ideas clave de mi trabajo de forma clara y directa. <br> **TB1:** Sustenté ante el docente y el equipo las decisiones de experiencia de usuario, prototipado interactivo y arquitectura de la información aplicadas a las vistas de los segmentos objetivo. <br> **AV2:** Conduje sesiones de validación de usabilidad con usuarios representativos, guiando la ejecución de flujos interactivos mediante instrucciones claras y libres de tecnicismos. <br><br> **Pardo Chumpitazi, Kevin Patrick** <br> **AV1:** Conduje las sesiones de alineamiento técnico para definir la arquitectura de GitFlow y el uso de Conventional Commits, transmitiendo de manera clara las directrices de control de versiones y estándares de documentación al equipo. <br> **TB1:** Expuse la estrategia de configuración del entorno de desarrollo, el despliegue continuo en la nube para la Landing Page y la aplicación web, y lideré la coordinación oral de los entregables del Sprint 2. <br> **AV2:** Sustenté la integración entre la aplicación frontend en Angular y los servicios RESTful en Spring Boot, comunicando la trazabilidad técnica de los repositorios y releases durante la revisión del Sprint 3. <br><br> **Becerra Durand, Sebastian Uriel** <br> **AV1:** Conduje la entrevista cualitativa a Laura Gamarra (Entrevista 2) en el Capítulo 2, adaptando el cuestionario a un lenguaje claro y recopilando de forma directa sus hábitos de compra, sensibilidad de precios y fricciones de movilidad. <br> **TB1:** Presenté en la exposición síncrona el funcionamiento de las vistas orientadas al segmento de comerciantes minoristas y la implementación del soporte de internacionalización (i18n). <br> **AV2:** Ejecuté entrevistas de validación con comerciantes locales, explicando de forma accesible el uso del módulo de inventario y ofertas relámpago para recoger retroalimentación directa. <br><br> **Casós Torre, Miguel André** <br> **AV1:** Participé en la discusión y explicación de decisiones relacionadas con el diseño y la arquitectura de Preciazo, comunicando al equipo los criterios utilizados para organizar los Bounded Contexts y representar la solución mediante diagramas técnicos. <br> **TB1:** Expliqué la evolución del modelado táctico de Domain-Driven Design y el desacoplamiento de componentes durante la sustentación de la etapa TB1. <br> **AV2:** Sustenté la arquitectura por capas de los Bounded Contexts en el servidor backend y la exposición de contratos de servicio durante la demostración técnica. <br><br> **Miranda Romero, Sergio Luis** <br> **AV1:** Participé activamente en la discusión y alineamiento en equipo sobre la presentación del proyecto, transmitiendo las ideas clave del Capítulo 3 y aportando retroalimentación para estructurar una narrativa clara y coherente para la exposición. <br> **TB1:** Expuse la priorización del Sprint Backlog 2 y demostré la navegación de las vistas del comprador independiente integradas durante el segundo sprint. <br> **AV2:** Comuniqué los resultados de las pruebas funcionales de extremo a extremo y la correspondencia de los flujos implementados frente a los criterios de aceptación en Gherkin. | **AV1:** Durante AV1, el equipo fortaleció su capacidad para comunicar ideas y decisiones del proyecto de manera clara, adaptando la explicación según el contexto y la audiencia. <br><br> **TB1:** Durante TB1, el equipo consolidó su desenvolvimiento en la sustentación oral del prototipo funcional y de la arquitectura frontend, transmitiendo tanto el valor comercial para los usuarios como los fundamentos de ingeniería aplicados en el Sprint 2. <br><br> **AV2:** Durante AV2, el equipo demostró solvencia comunicativa frente a audiencias mixtas: empleó un lenguaje empático y accesible durante las entrevistas de validación con compradores y bodegueros, y utilizó precisión técnica al sustentar la integración de los Web Services y la arquitectura DDD. <br><br> **TB2:** Durante el cierre de TB2, el equipo preparó la demostración integrada de extremo a extremo en Microsoft Azure (Landing Page, Web App Angular y API RESTful con Swagger UI), articulando de forma transparente tanto los resultados verificados como el alcance real del MVP y las pruebas pendientes. |
+| **Comunica por escrito con efectividad a diferentes rangos de audiencia.** | **Capillo Lema, Mía Valentina** <br> **AV1:** Redacté el resumen de las entrevistas, estructuré la documentación técnica con diagramas de Wireflow y User Flow, y usé mensajes de Git claros para coordinar el avance del repositorio. <br> **TB1:** Documenté la evolución de los mockups de alta fidelidad y las pautas de diseño responsivo del Capítulo 4, asegurando coherencia visual en el informe técnico. <br> **AV2:** Estructuré el protocolo de tareas para las entrevistas de validación y registré los hallazgos de evaluación heurística bajo el estándar de severidad establecido. <br><br> **Pardo Chumpitazi, Kevin Patrick** <br> **AV1:** Elaboré y estandaricé las plantillas técnicas del informe, supervisando la trazabilidad de los commits, el orden formal del Registro de Versiones y la rigurosidad conceptual entre el problema del negocio y la arquitectura propuesta. <br> **TB1:** Redacté la planificación, métricas y evidencias de despliegue del Sprint 2 en el Capítulo 5, estandarizando las tablas de control de versiones y el cumplimiento de estilo del documento. <br> **AV2:** Documenté la gestión de configuración de los cuatro repositorios del proyecto, reformulé los Sprint Goals bajo el estándar de Scrum.org y consolidé la evidencia de ejecución del Sprint 3. <br><br> **Becerra Durand, Sebastian Uriel** <br> **AV1:** Redacté y documenté la bitácora y resumen de la entrevista 2 en la sección 2.2.2 del Capítulo 2, estructurando las respuestas empíricas para el análisis de requisitos del segmento de compradores. <br> **TB1:** Documenté los diccionarios de traducción i18n (inglés y español) y las evidencias de accesibilidad web (a11y) implementadas en la plataforma. <br> **AV2:** Redacté las bitácoras de las entrevistas de validación del segmento minorista en la sección 5.3.2, sintetizando las observaciones de usabilidad reportadas por los usuarios. <br><br> **Casós Torre, Miguel André** <br> **AV1:** Participé en la elaboración y revisión de documentación técnica del proyecto, incluyendo Domain-Driven Design, arquitectura C4, diagramas de clases y diseño de base de datos, procurando mantener una redacción clara y coherente entre los artefactos. <br> **TB1:** Refiné la documentación de los diagramas de clases UML y el modelo relacional por Bounded Context con identificadores `BIGINT` en el Capítulo 4. <br> **AV2:** Reorganicé la especificación arquitectónica priorizando los Bounded Contexts Core, de Soporte y Genéricos, e incorporé los diagramas C4 de componentes detallados y la documentación OpenAPI/Swagger. <br><br> **Miranda Romero, Sergio Luis** <br> **AV1:** Redacté la especificación de requisitos del Capítulo 3 (historias de usuario, Impact Mapping y Product Backlog), adaptando el lenguaje mediante el estándar Gherkin para los desarrolladores y una redacción clara orientada al negocio para los stakeholders. <br> **TB1:** Desglosé y documenté las tareas técnicas del Sprint Backlog 2 en Trello y en las tablas de seguimiento del Capítulo 5. <br> **AV2:** Reordené las User Stories y Technical Stories según la jerarquía de Bounded Contexts y documenté el desglose de tareas estimadas del Sprint Backlog 3. | **AV1:** Durante AV1, el equipo aplicó comunicación escrita para documentar requisitos, decisiones de diseño y arquitectura, manteniendo consistencia entre el informe y los artefactos técnicos desarrollados. <br><br> **TB1:** Durante TB1, el equipo perfeccionó la trazabilidad escrita entre los artefactos de diseño UX/UI, la planificación ágil por Sprints y la evidencia de commits bajo Conventional Commits. <br><br> **AV2:** Durante AV2, el equipo estandarizó rigurosamente la terminología de ingeniería de software, documentó contratos de API RESTful con OpenAPI para desarrolladores y redactó reportes de validación heurística comprensibles para todo tipo de stakeholders. <br><br> **TB2:** Durante el cierre de TB2, el equipo consolidó la trazabilidad completa entre código, pruebas automatizadas (35 pruebas Backend y 35 pruebas Angular), despliegues en Azure y documentación técnica del Sprint 4, retirando plantillas sin respaldo y registrando con rigor la evidencia verificada. |
 
 ---
 
@@ -2711,8 +2722,8 @@ Los artefactos web de Preciazo se despliegan mediante servicios de Microsoft Azu
 | Componente | Plataforma Cloud / Hosting | Estrategia de Despliegue | URL Oficial |
 | :--- | :--- | :--- | :--- |
 | **Landing Page** | Azure Static Web Apps / GitHub Pages | Despliegue continuo automatizado desde la rama `main` | [https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/](https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/) |
-| **Frontend Web Application** | Azure Static Web Apps | Compilación de producción en Angular vía GitHub Actions desde `main` | [https://purple-sand-0df2c4410.6.azurestaticapps.net](https://purple-sand-0df2c4410.6.azurestaticapps.net) |
-| **RESTful Web Services** | Azure App Service (Linux / Java 25) | Empaquetado Maven (`.jar`) y publicación en el grupo de recursos `rg-preciazo` | [https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net](https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net) |
+| **Frontend Web Application** | Azure Static Web Apps | Compilación de producción en Angular vía GitHub Actions desde `main` | [https://preciazo-web-app.azurewebsites.net](https://preciazo-web-app.azurewebsites.net) |
+| **RESTful Web Services** | Azure App Service (Linux / Java 25) | Empaquetado Maven (`.jar`) y publicación en el grupo de recursos `rg-preciazo` | [https://preciazo-platform-api.azurewebsites.net](https://preciazo-platform-api.azurewebsites.net) |
 
 #### Flujo de Configuración en Azure:
 1. **Landing Page**: Publicación del sitio web estático mediante el servicio de alojamiento configurado en Microsoft Azure..
@@ -2944,7 +2955,7 @@ Al tratarse de un sprint enfocado en la maquetación frontend de las vistas para
 Los artefactos del proyecto se encuentran desplegados y funcionando correctamente en sus respectivos entornos de producción:
 
 * **Landing Page (Azure Static Web Apps):** [https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/](https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/)
-* **Plataforma Web / Frontend (Azure Static Web Apps):** [https://purple-sand-0df2c4410.6.azurestaticapps.net](https://purple-sand-0df2c4410.6.azurestaticapps.net)
+* **Plataforma Web / Frontend (Azure Static Web Apps):** [https://preciazo-web-app.azurewebsites.net](https://preciazo-web-app.azurewebsites.net)
 
 Se realizó una auditoría con la herramienta **Google Lighthouse** sobre la plataforma desplegada en Azure Static Web Apps para verificar el cumplimiento de los estándares de rendimiento y calidad:
 
@@ -3036,7 +3047,7 @@ Durante el Sprint 3 se implementó el servidor backend en el repositorio `precia
 
 En este sprint se verificó la ejecución integrada de la experiencia web de **Preciazo**, comprobando el flujo desde la Landing Page hacia las vistas de autenticación y registro, la conmutación dinámica de idioma (Inglés `en_US` por defecto y Español `es_419`), la gestión de listas de compras con presupuesto límite, el comparador multiestablecimiento y el panel administrativo para comerciantes minoristas.
 
-* **Enlace a la Aplicación Web en Ejecución (Azure Static Web Apps):** [https://purple-sand-0df2c4410.6.azurestaticapps.net](https://purple-sand-0df2c4410.6.azurestaticapps.net)
+* **Enlace a la Aplicación Web en Ejecución (Azure Static Web Apps):** [https://preciazo-web-app.azurewebsites.net](https://preciazo-web-app.azurewebsites.net)
 * **Enlace al Video de Demostración de Navegación (Microsoft Stream):** [Ver Demostración de Navegación en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQCEOW9isi3LT7sIUmtoPLwAASmuwYzj-IDSyuesd5m1h3s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=0Pq9Zi)
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
@@ -3044,7 +3055,7 @@ En este sprint se verificó la ejecución integrada de la experiencia web de **P
 Los servicios web RESTful desarrollados en `preciazo-platform` se encuentran documentados bajo la especificación **OpenAPI 3.1** mediante **Swagger UI**, permitiendo probar cada endpoint con cargas útiles JSON de muestra y verificar los códigos de estado HTTP:
 
 * **Repositorio de Web Services:** [https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-platform](https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-platform)
-* **URL de Documentación OpenAPI / Swagger UI:** [https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net/swagger-ui/index.html](https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net/swagger-ui/index.html)
+* **URL de Documentación OpenAPI / Swagger UI:** [https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html](https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html)
 
 <div align="center">
   <img src="../assets/backend.png" alt="Documentación interactiva en Swagger UI" width="850">
@@ -3075,9 +3086,9 @@ Los servicios web RESTful desarrollados en `preciazo-platform` se encuentran doc
 Durante el Sprint 3 se configuró y verificó el despliegue de los tres productos digitales que conforman la solución **Preciazo** en **Microsoft Azure** (grupo de recursos `rg-preciazo`):
 
 * **Landing Page (Azure Static Web Apps):** [https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/](https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/)
-* **Frontend Web Application (Azure Static Web Apps):** [https://purple-sand-0df2c4410.6.azurestaticapps.net](https://purple-sand-0df2c4410.6.azurestaticapps.net)
-* **RESTful Web Services (Azure App Service):** [https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net](https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net)
-* **Swagger UI en Producción (Azure App Service):** [https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net/swagger-ui/index.html](https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net/swagger-ui/index.html)
+* **Frontend Web Application (Azure Static Web Apps):** [https://preciazo-web-app.azurewebsites.net](https://preciazo-web-app.azurewebsites.net)
+* **RESTful Web Services (Azure App Service):** [https://preciazo-platform-api.azurewebsites.net](https://preciazo-platform-api.azurewebsites.net)
+* **Swagger UI en Producción (Azure App Service):** [https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html](https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html)
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
@@ -3167,20 +3178,48 @@ Planning 4.
 | `Open-Source-1ASI0729-2620-7750/preciazo-web-app` | `develop` | `2894881` | `feat(pages): connect buyer and merchant pages to restful api endpoints` | 26/11/2026 |
 | `Open-Source-1ASI0729-2620-7750/preciazo-landing-page` | `main` | `3fe2981` | `feat(landing): add en_US/es_419 i18n, segment ctas, video embeds and terms modal` | 26/11/2026 |
 
-#### 5.2.4.5. Execution & Services Documentation Evidence for Sprint Review
+#### 5.2.4.5. Execution Evidence for Sprint Review
 
-* **Verificación automatizada del Backend (`mvnw clean verify`, Java 27.0.1):** **30 pruebas ejecutadas, 0 fallos, 0 errores, 0 omitidos** (`PreciazoEndToEndApiTest`, `ShoppingListApiTest`, `BackendHttpTest`, pruebas de dominio/eventos).
-* **Verificación de producción del Frontend (`ng build`, Angular 22.2.2):** Compilación de producción completada sin errores (`dist/preciazo-frontend-app`, 2.78 s).
+* **Verificación automatizada del Backend (`preciazo-platform`, `mvnw clean package`, JDK 27 / release 25):** **35 pruebas ejecutadas, 0 fallos, 0 errores, 0 omitidos** (`BackendHttpTest`, `PreciazoEndToEndApiTest`, `MerchantAccessApiTest`, `AccountAccessPolicyTest`, `ShoppingListApiTest`, `ShoppingListTest`, `DomainEventPublisherTest`, `ProblemDetailTest`, `ResultTest`, `PreciazoWebServicesApplicationTests`).
+* **Verificación automatizada y compilación del Frontend (`preciazo-web-app`, Angular 22.2.2 + Vitest 5.0.3):** **`npm ci` exitoso, `npm test -- --watch=false` con 14/14 archivos y 35/35 pruebas aprobadas**, y `npm run build` completado sin errores (`dist/preciazo-frontend-app`).
+* **Prueba integrada en Microsoft Azure (entorno producción verificado el 29/11/2026):**
+  * **Landing Page:** `HTTP 200`, CTAs diferenciados para `role=buyer` y `role=merchant` verificados hacia `preciazo-web-app.azurewebsites.net`.
+  * **Flujo Comprador:** inicio de sesión JWT (`carlos.mendoza@preciazo.pe`), creación de lista (`POST /api/v1/shopping-lists`), agregado de ítem (`POST /items`) y verificación de persistencia tras recarga (`GET /items`).
+  * **Flujo Comerciante:** inicio de sesión JWT (`alberto.ramos@preciazo.pe`), creación de promoción (`POST /api/v1/merchant/promotions`), verificación tras recarga (`GET /promotions`) y limpieza (`DELETE`).
+  * **Fallo controlado:** credenciales inválidas retornan `HTTP 401` con contrato RFC 9457 (`ProblemDetail`).
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+* **Swagger UI en Producción (OpenAPI 3.1):** [https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html](https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html) (`25` endpoints documentados en `9` grupos OpenAPI con esquema de seguridad `bearerAuth`).
 
 | Bounded Context (Tag OpenAPI) | Endpoints implementados | Autenticación | Códigos HTTP |
 | :--- | :--- | :---: | :---: |
-| **Authentication / Roles / Users** | `POST /api/v1/authentication/sign-up`, `POST /api/v1/authentication/sign-in`, `GET /api/v1/roles`, `GET /api/v1/users/me`, `GET /api/v1/users`, `GET /api/v1/users/{id}` | Público (sign-up/sign-in/roles) / Bearer JWT (`/users`) | `200`, `201`, `401`, `409` |
-| **Shopping Lists** | `POST/GET /api/v1/shopping-lists`, `GET /api/v1/shopping-lists/{id}`, `GET/POST /items`, `PATCH/DELETE /items/{itemId}`, `GET/PATCH /budget` | Bearer JWT (control de propietario) | `200`, `201`, `204`, `401`, `403`, `404` |
+| **Authentication / Roles / Users** | `POST /api/v1/authentication/sign-up`, `POST /api/v1/authentication/sign-in`, `GET /api/v1/roles`, `GET /api/v1/users/me`, `GET /api/v1/users`, `GET /api/v1/users/{id}` | Público (sign-up/sign-in/roles) / Bearer JWT (`/users`, RBAC admin en `v2.0.0`) | `200`, `201`, `401`, `403`, `409` |
+| **Shopping Lists** | `POST/GET /api/v1/shopping-lists`, `GET /api/v1/shopping-lists/{id}`, `GET/POST /items`, `PATCH/DELETE /items/{itemId}`, `GET/PATCH /budget` | Bearer JWT (control estricto de propietario) | `200`, `201`, `204`, `401`, `403`, `404` |
 | **Catalog & Pricing** | `GET /api/v1/catalog/products`, `GET /api/v1/catalog/stores`, `GET /api/v1/catalog/deals`, `GET /api/v1/catalog/compare` | Público | `200` |
-| **Merchant Management** | `GET/PUT /api/v1/merchant/store`, `GET/POST/PATCH /api/v1/merchant/inventory`, `GET/POST/DELETE /api/v1/merchant/promotions` | Bearer JWT | `200`, `201`, `204`, `401`, `404` |
+| **Merchant Management** | `GET/PUT /api/v1/merchant/store`, `GET/POST/PATCH /api/v1/merchant/inventory`, `GET/POST/DELETE /api/v1/merchant/promotions` | Bearer JWT (aislamiento por titular de tienda en `v2.0.0`) | `200`, `201`, `204`, `400`, `401`, `403`, `404` |
 | **Community Price Verification** | `GET/POST /api/v1/verifications`, `POST /api/v1/verifications/{id}/confirm`, `POST /api/v1/verifications/{id}/reject` | Público (`GET`) / Bearer JWT (`POST`) | `200`, `201`, `401`, `404` |
-| **Route Planning (OSRM)** | `POST /api/v1/routes/optimize` (integración externa **OSRM OpenStreetMap** con fallback Haversine) | Bearer JWT | `200`, `401` |
-| **Analytics & Engagement** | `GET /api/v1/analytics/merchant-summary` | Bearer JWT | `200`, `401` |
+| **Route Planning (OSRM)** | `POST /api/v1/routes/optimize` (integración externa **OSRM OpenStreetMap** con respaldo real **Haversine** y origen configurable) | Bearer JWT | `200`, `401` |
+| **Analytics & Engagement** | `GET /api/v1/analytics/merchant-summary` | Bearer JWT | `200`, `401`, `403` |
+
+* **Alcance real del MVP en comparación y rutas:** El comparador (`GET /api/v1/catalog/compare`) evalúa el catálogo filtrado por radio y establecimientos sin recibir aún las cantidades personalizadas de la lista activa del comprador (mejora identificada para una iteración posterior). El planificador de rutas (`POST /api/v1/routes/optimize`) consulta **OSRM** con origen configurable (por defecto Miraflores, Lima) sobre el conjunto de establecimientos base y utiliza un cálculo real de distancia **Haversine** como respaldo ante indisponibilidad externa.
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+| Producto | Repositorio / Versión | URL Pública en Microsoft Azure | Estado verificado |
+| :--- | :--- | :--- | :---: |
+| **Landing Page** | `preciazo-landing-page` (`v3.0.0`) | [https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/](https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/) | `HTTP 200` (plan `F1`) |
+| **Frontend Web Application** | `preciazo-web-app` (`v2.0.0`) | [https://preciazo-web-app.azurewebsites.net/](https://preciazo-web-app.azurewebsites.net/) | `HTTP 200` (plan `F1`) |
+| **RESTful Web Services** | `preciazo-platform` (`v1.0.0` vivo en Azure / `v2.0.0` en `main` listo para despliegue) | [https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html](https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html) | `HTTP 200` (plan `B1`, H2 persistente) |
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Durante el Sprint 4, la colaboración se registró mediante ramas `feature/`, `hotfix/` y Pull Requests revisados en los cuatro repositorios de la organización `Open-Source-1ASI0729-2620-7750`:
+
+* **`preciazo-platform` (`mcasos`):** implementación de los 7 Bounded Contexts, JWT/IAM, OSRM, PR #1 (`hotfix/merchant-authorization`, RBAC y titularidad de tienda) y PR #2 (`publish/optional-jwt-secret`).
+* **`preciazo-web-app` (`MiaCL-5`, `mcasos`):** PRs #1–#6 en `develop` incorporando `shared` kernel (`BaseApi`, `BaseEndpoint`, `BaseForm`), `ngx-translate`, módulo `iam` (`IamStore`, guards, interceptors) y módulo `shopping` (`ShoppingStore`), más correcciones de manejo de errores y persistencia en `Merchant`, `Compare`, `Route` y `Verification`.
+* **`preciazo-landing-page` (`MiaCL-5`, `mcasos`):** PR #1 (`feature/landing-i18n-translations`), PR #2 (`feature/video-platform-links`) y actualización de CTAs hacia el despliegue activo de Azure.
+* **`preciazo-report` (`mcasos`, `MiaCL-5`, `sebasdev28`):** consolidación de diagramas C4/UML, descomposición del Sprint Backlog 4 (`ccac228`), documentación de usuarios de prueba (`7ec69fe`), PR #21 (`feature/sprint-4`) y cierre final de TB2.
 
 ---
 
@@ -3254,122 +3293,11 @@ A continuación, se presenta la documentación y evidencia de la sesión de vali
   * **Resumen de los principales aportes:**
     > Durante la sesión, la usuaria indicó que los colores utilizados en la interfaz son amigables y generan una experiencia visual agradable. Asimismo, señaló que el desplazamiento y la navegación a través de las distintas secciones de la plataforma resultaron claros e intuitivos, permitiendo ubicar la información de manera precisa. Tras explorar los flujos principales, manifestó que por el momento no halló fallas ni errores críticos en el funcionamiento del sistema.
 
-<br>
-
-* **Entrevista 2:**
-  * **Nombre y Apellidos:** `[Ingresar nombre completo]`
-  * **Edad:** `[XX]` años
-  * **Distrito de residencia:** `[Ingresar distrito, Lima]`
-  * **Ocupación:** `[Ingresar ocupación]`
-  * **Fecha de entrevista:** `[DD/MM/2026]`
-  * **Plataforma de video:** Microsoft Stream
-  * **Enlace de Video Compilado:** `[Ver Registro Consolidado de Validación en Microsoft Stream](PEGAR_URL_AQUI)`
-  * **Código de acceso (si aplica):** `[Ingresar código o N/A]`
-  * **Timing de inicio y término:** `XX:XX - YY:YY`
-  * **Duración:** `XX:XX min`
-  * **Perfil técnico y entorno digital:**
-    * *Dispositivos habituales:* `[Ej. Smartphone iOS / Android y PC]`
-    * *Navegador de preferencia:* `[Ej. Google Chrome / Safari]`
-    * *Canales digitales e influencias:* `[Ej. Yape, WhatsApp, catálogos digitales]`
-  * **Captura de evidencia:**
-
-
-  * **Resumen de los principales aportes:**
-    > `[Redactar un párrafo resumiendo la experiencia del usuario con las pantallas, su opinión sobre el control de presupuesto/modo compra y sus recomendaciones de mejora visual o funcional.]`
-
-<br>
-
-* **Entrevista 3:**
-  * **Nombre y Apellidos:** `[Ingresar nombre completo]`
-  * **Edad:** `[XX]` años
-  * **Distrito de residencia:** `[Ingresar distrito, Lima]`
-  * **Ocupación:** `[Ingresar ocupación]`
-  * **Fecha de entrevista:** `[DD/MM/2026]`
-  * **Plataforma de video:** Microsoft Stream
-  * **Enlace de Video Compilado:** `[Ver Registro Consolidado de Validación en Microsoft Stream](PEGAR_URL_AQUI)`
-  * **Código de acceso (si aplica):** `[Ingresar código o N/A]`
-  * **Timing de inicio y término:** `YY:YY - ZZ:ZZ`
-  * **Duración:** `XX:XX min`
-  * **Perfil técnico y entorno digital:**
-    * *Dispositivos habituales:* `[Ej. Smartphone Android y Laptop]`
-    * *Navegador de preferencia:* `[Ej. Google Chrome]`
-    * *Canales digitales e influencias:* `[Ej. Redes sociales, billeteras digitales]`
-  * **Captura de evidencia:**
-
-
-  * **Resumen de los principales aportes:**
-    > `[Redactar un párrafo resumiendo la validación de la interfaz por parte del usuario, su percepción sobre la verificación comunitaria y su calificación general de usabilidad.]`
-
 ---
 
-#### Segmento 2: Comerciantes Minoristas
+#### Declaración de muestra disponible (TB2)
 
-* **Entrevista 4:**
-  * **Nombre y Apellidos:** `[Ingresar nombre completo]`
-  * **Edad:** `[XX]` años
-  * **Distrito de residencia:** `[Ingresar distrito, Lima]`
-  * **Ocupación / Rubro del Comercio:** `[Ej. Propietario y Administrador de Bodega]`
-  * **Fecha de entrevista:** `[DD/MM/2026]`
-  * **Plataforma de video:** Microsoft Stream
-  * **Enlace de Video Compilado:** `[Ver Registro Consolidado de Validación en Microsoft Stream](PEGAR_URL_AQUI)`
-  * **Código de acceso (si aplica):** `[Ingresar código o N/A]`
-  * **Timing de inicio y término:** `ZZ:ZZ - AA:AA`
-  * **Duración:** `XX:XX min`
-  * **Perfil técnico y entorno digital:**
-    * *Dispositivos habituales:* `[Ej. Smartphone Android y Laptop]`
-    * *Navegador de preferencia:* `[Ej. Google Chrome]`
-    * *Canales digitales e influencias:* `[Ej. Yape, Plin, WhatsApp Business]`
-  * **Captura de evidencia:**
-
-
-  * **Resumen de los principales aportes:**
-    > `[Redactar un párrafo detallando qué tan fácil le resultó al comerciante entender el dashboard de métricas, el manejo de inventario con switches y qué ajustes sugirió para su trabajo diario.]`
-
-<br>
-
-* **Entrevista 5:**
-  * **Nombre y Apellidos:** `[Ingresar nombre completo]`
-  * **Edad:** `[XX]` años
-  * **Distrito de residencia:** `[Ingresar distrito, Lima]`
-  * **Ocupación / Rubro del Comercio:** `[Ej. Administrador de Minimarket Familiar]`
-  * **Fecha de entrevista:** `[DD/MM/2026]`
-  * **Plataforma de video:** Microsoft Stream
-  * **Enlace de Video Compilado:** `[Ver Registro Consolidado de Validación en Microsoft Stream](PEGAR_URL_AQUI)`
-  * **Código de acceso (si aplica):** `[Ingresar código o N/A]`
-  * **Timing de inicio y término:** `AA:AA - BB:BB`
-  * **Duración:** `XX:XX min`
-  * **Perfil técnico y entorno digital:**
-    * *Dispositivos habituales:* `[Ej. Smartphone Android y PC]`
-    * *Navegador de preferencia:* `[Ej. Google Chrome]`
-    * *Canales digitales e influencias:* `[Ej. Yape, redes sociales, grupos vecinales]`
-  * **Captura de evidencia:**
-
-
-  * **Resumen de los principales aportes:**
-    > `[Redactar un párrafo detallando la reacción del comerciante ante el módulo de creación de promociones, la validación por RUC y el tiempo que estima que le tomaría usar la plataforma.]`
-
-<br>
-
-* **Entrevista 6:**
-  * **Nombre y Apellidos:** `[Ingresar nombre completo]`
-  * **Edad:** `[XX]` años
-  * **Distrito de residencia:** `[Ingresar distrito, Lima]`
-  * **Ocupación / Rubro del Comercio:** `[Ej. Propietario y Administrador de Bodega]`
-  * **Fecha de entrevista:** `[DD/MM/2026]`
-  * **Plataforma de video:** Microsoft Stream
-  * **Enlace de Video Compilado:** `[Ver Registro Consolidado de Validación en Microsoft Stream](PEGAR_URL_AQUI)`
-  * **Código de acceso (si aplica):** `[Ingresar código o N/A]`
-  * **Timing de inicio y término:** `BB:BB - CC:CC`
-  * **Duración:** `XX:XX min`
-  * **Perfil técnico y entorno digital:**
-    * *Dispositivos habituales:* `[Ej. Smartphone Android y Laptop]`
-    * *Navegador de preferencia:* `[Ej. Google Chrome]`
-    * *Canales digitales e influencias:* `[Ej. Yape, redes sociales (WhatsApp, TikTok, Facebook)]`
-  * **Captura de evidencia:**
-
-
-  * **Resumen de los principales aportes:**
-    > `[Redactar un párrafo detallando la valoración general del comerciante sobre la utilidad del panel para atraer clientes de la zona y sus sugerencias finales sobre la interfaz.]`
+Para el cierre del ciclo **TB2**, la muestra de entrevistas de validación grabadas con evidencia verificable corresponde a **1 sesión completa en el Segmento 1 (Compradores Independientes — Avril Camila Lagos Arauco, 09:51 min en Microsoft Stream)** y **0 sesiones grabadas en el Segmento 2 (Comerciantes Minoristas)**. Las fichas de plantilla sin respaldo fueron retiradas del informe para mantener rigor documental. La evaluación de usabilidad de ambos portales se complementa con la **Evaluación Heurística** detallada en la sección `5.3.3` (14 hallazgos documentados con severidad y recomendaciones).
 
 ---
 
@@ -3986,9 +3914,11 @@ La siguiente captura corresponde a la versión publicada del Video About-the-Pro
 
 ## Conclusiones y recomendaciones
 
-1. **Conclusión sobre validación y valor de negocio:** Las sesiones de investigación y validación empírica confirmaron que los compradores independientes requieren contrastar el costo consolidado de su canasta frente al gasto y tiempo de traslado urbano, mientras que los comerciantes minoristas necesitan un canal digital ágil y libre de comisiones abusivas para visibilizar sus ofertas locales. La interfaz de **Preciazo** y la evaluación heurística (que permitió identificar y documentar 14 oportunidades de mejora en usabilidad, diseño inclusivo y arquitectura de la información) validan la claridad de los flujos de presupuesto límite, comparación multitienda y gestión de inventario.
-2. **Conclusión sobre arquitectura DDD e implementación Full-Stack:** La organización del sistema en siete Bounded Contexts jerarquizados en Core (`Catalog and Pricing`, `Route Planning` y `Shopping Planning`), Soporte (`Merchant Management`, `Community Price Verification` y `Analytics and Engagement`) y Genérico (`Identity and Access`), implementados bajo una arquitectura por capas en **Java 25 con Spring Boot** (`preciazo-platform`) y **Angular** (`preciazo-web-app`), garantizó el desacoplamiento del dominio y la exposición estandarizada de contratos RESTful documentados con OpenAPI 3.1 en **Microsoft Azure App Service**.
-3. **Conclusión sobre gestión del proyecto, GitFlow y trabajo colaborativo:** La aplicación rigurosa del marco de trabajo Scrum (mediante tableros Kanban en Trello por cada Sprint), el flujo de ramificación GitFlow (`main`, `develop` y ramas `feature/`) y la convención de *Conventional Commits* en los cuatro repositorios de la organización permitieron mantener trazabilidad continua, revisiones por pares efectivas y despliegues automatizados en la nube.
+1. **Conclusión sobre hipótesis Lean UX, evidencia observada y brechas sin medir:**
+   * **Hipótesis 1 y 2 (ahorro consolidado y control de presupuesto para compradores):** Las pruebas integradas en Azure y la entrevista de validación del Segmento 1 confirmaron la viabilidad técnica y claridad percibida de los flujos de listas con presupuesto límite, comparación multitienda y optimización de rutas con OSRM + respaldo Haversine. **Quedó sin medir** el porcentaje de ahorro real mensual sostenido y la retención en uso prolongado por tratarse de un MVP académico.
+   * **Hipótesis 3 y 4 (visibilidad digital y gestión ágil para comerciantes + confianza comunitaria):** Se verificó de extremo a extremo la persistencia de tienda, inventario, promociones y reportes comunitarios en el API RESTful con control de acceso por rol y titularidad de tienda. **Quedó sin medir** la adopción en campo por comerciantes minoristas (0 entrevistas grabadas en el Segmento 2) y el impacto real en visitas físicas a bodegas.
+2. **Conclusión sobre arquitectura DDD, alcance real del MVP e implementación Full-Stack:** La organización del sistema en siete Bounded Contexts (`iam`, `shopping`, `catalog`, `merchant`, `verification`, `routing`, `analytics`) en **Java 27 / Spring Boot 4.1.2** (`preciazo-platform`, 35/35 pruebas) y **Angular 22** (`preciazo-web-app`, 35/35 pruebas con Vitest y `ngx-translate`) garantizó el desacoplamiento del dominio y la publicación de contratos OpenAPI 3.1 en Microsoft Azure. Como alcance real del MVP, el comparador opera sobre el catálogo filtrado sin ponderar aún las cantidades individuales de una lista de compras, la ruta parte de establecimientos base con origen configurable y respaldo Haversine real, y la Landing Page estática no almacena formularios de contacto (deriva a correo electrónico y a la Web App).
+3. **Conclusión sobre gestión del proyecto, GitFlow y trabajo colaborativo:** El uso de Scrum, GitFlow (`main`, `develop`, ramas `feature/` y `hotfix/`), Pull Requests y *Conventional Commits* en los cuatro repositorios permitió mantener trazabilidad verificable entre diseño, pruebas automatizadas y despliegue en la nube. Como recomendación para una fase post-curso, se sugiere completar la validación de campo con comerciantes minoristas, enlazar el comparador directamente con las cantidades de la lista activa y publicar los videos finales de exposición TB2 y *About-the-Team*.
 
 ## Video About-the-Team
 
@@ -4036,8 +3966,8 @@ En esta sección se documenta el **Video About-the-Team** del equipo **PeruTech*
   * *Sprint 3 Backlog Board:* [https://trello.com/b/IpWFADMg/preciazo-sprint-3](https://trello.com/b/IpWFADMg/preciazo-sprint-3)
 * **Anexo F — Entornos Desplegados en Producción (Microsoft Azure):**
   * *Landing Page:* [https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/](https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/)
-  * *Frontend Web Application:* [https://purple-sand-0df2c4410.6.azurestaticapps.net](https://purple-sand-0df2c4410.6.azurestaticapps.net)
-  * *RESTful Web Services (Swagger UI):* [https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net/swagger-ui/index.html](https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net/swagger-ui/index.html)
+  * *Frontend Web Application:* [https://preciazo-web-app.azurewebsites.net](https://preciazo-web-app.azurewebsites.net)
+  * *RESTful Web Services (Swagger UI):* [https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html](https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html)
 
 <div style="page-break-before: always;"></div>
 
