@@ -1895,9 +1895,15 @@ Route Planning decide el orden de las paradas con la matriz de distancias/duraci
 
 ### 4.6.3. Software Architecture Container Diagrams
 
-El modelo de contenedores C4 de **Preciazo** está conformado por cuatro contenedores independientes: **Landing Page** (HTML5/CSS3/JS con soporte bilingüe `en_US`/`es_419`), **Web Application (Angular SPA)** (aplicación web responsiva en Angular 22, TypeScript y Angular Material que atiende los portales de Comprador Independiente y Comerciante Minorista), **Preciazo RESTful Web Services** (monolito modular en Java 27 / Spring Boot 4.1.2 con 7 Bounded Contexts, seguridad JWT y OpenAPI 3.1) y **Relational Database** (MySQL 8.4 con tablas aisladas lógicamente por contexto).
+El modelo de contenedores C4 de **Preciazo** sigue el estándar de Simon Brown para aplicaciones SPA y está conformado por cinco contenedores independientes:
 
-La Landing Page presenta el modelo de negocio y redirige mediante CTAs diferenciados por segmento hacia la **Web Application** (`#/login?role=buyer` y `#/login?role=merchant`). La **Web Application** consume los endpoints de **Preciazo RESTful Web Services** mediante HTTPS/JSON enviando el token Bearer JWT y el encabezado `Accept-Language`. En el lado externo, el backend integra el servicio de terceros **OSRM (OpenStreetMap Routing Machine)** para distancias y tiempos reales de ruta multiparada, además del contrato de verificación fiscal RUC.
+1. **Landing Page** (`HTML5, CSS3, JavaScript`): sitio estático promocional bilingüe (`en_US` por defecto y `es_419`) con CTAs por segmento, videos incrustados y Términos de Servicio.
+2. **Web Application** (`Azure Static Web Apps`): servidor de alojamiento web que entrega los recursos estáticos compilados y el bundle de la aplicación Angular al navegador del usuario.
+3. **Single-Page Application (SPA)** (`Angular 22, TypeScript, Angular Material`): se ejecuta en el navegador del cliente y brinda los portales interactivos de Comprador Independiente y Comerciante Minorista.
+4. **API Application (`preciazo-platform`)** (`Java 27, Spring Boot 4.1.2, Spring Security JWT`): monolito modular DDD/CQRS con 7 Bounded Contexts documentados con OpenAPI 3.1.
+5. **Relational Database** (`MySQL 8.4`): persiste las tablas operacionales aisladas lógicamente por Bounded Context.
+
+La Landing Page redirige mediante CTAs diferenciados por segmento hacia la **Web Application** (`#/login?role=buyer` y `#/login?role=merchant`), la cual entrega la **SPA** al navegador. La **SPA** consume la **API Application** mediante HTTPS/JSON enviando el token Bearer JWT y el encabezado `Accept-Language`. En el lado externo, el backend integra **OSRM (OpenStreetMap Routing Machine)** para distancias y tiempos reales de ruta multiparada, además del contrato de verificación fiscal RUC.
 
 > **Diagrama-as-Code actualizado:** [`docs/architecture/c4-container.puml`](./architecture/c4-container.puml)
 

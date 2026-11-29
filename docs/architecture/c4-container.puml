@@ -11,17 +11,21 @@ System_Ext(ruc, "RUC Verification Service", "External fiscal verification contra
 
 System_Boundary(preciazo, "Preciazo Platform") {
     Container(landing, "Landing Page", "HTML5, CSS3, JavaScript (i18n en_US/es_419)", "Static marketing site with segment CTAs, embedded videos and Terms of Service.")
-    Container(webapp, "Web Application (Angular SPA)", "Angular 22, TypeScript, Angular Material", "Responsive Web App for Buyer and Merchant portals, consuming REST API with JWT Bearer auth.")
-    Container(api, "Preciazo RESTful Web Services", "Java 27, Spring Boot 4.1.2, Spring Security JWT", "Modular DDD/CQRS backend exposing 7 Bounded Contexts documented with OpenAPI 3.1.")
+    Container(webapp, "Web Application", "Azure Static Web Apps", "Delivers the compiled static assets and the Angular Single-Page Application to the user's browser.")
+    Container(spa, "Single-Page Application (SPA)", "Angular 22, TypeScript, Angular Material", "Runs in the user's browser; provides Buyer and Merchant portals, i18n (en_US/es_419) and JWT API integration.")
+    Container(api, "API Application (Preciazo Platform)", "Java 27, Spring Boot 4.1.2, Spring Security JWT", "Modular DDD/CQRS backend exposing 7 Bounded Contexts documented with OpenAPI 3.1.")
     ContainerDb(database, "Relational Database", "MySQL 8.4", "Persists operational tables isolated logically by Bounded Context.")
 }
 
 Rel(buyer, landing, "Discovers product & watches videos", "HTTPS")
 Rel(merchant, landing, "Discovers product & merchant plans", "HTTPS")
 Rel(landing, webapp, "Redirects via segment CTAs (?role=buyer|merchant)", "HTTPS")
-Rel(buyer, webapp, "Manages lists, compares prices, verifies & routes", "HTTPS")
-Rel(merchant, webapp, "Manages store, inventory, promotions & metrics", "HTTPS")
-Rel(webapp, api, "Consumes REST endpoints with Bearer JWT & Accept-Language", "HTTPS / JSON")
+Rel(buyer, webapp, "Visits Preciazo Web App", "HTTPS")
+Rel(merchant, webapp, "Visits Preciazo Web App", "HTTPS")
+Rel(webapp, spa, "Delivers to user's web browser", "HTTPS")
+Rel(buyer, spa, "Uses lists, price comparison, verification & routes", "Browser")
+Rel(merchant, spa, "Manages store, inventory, promotions & analytics", "Browser")
+Rel(spa, api, "Consumes REST endpoints with Bearer JWT & Accept-Language", "HTTPS / JSON")
 Rel(api, database, "Reads and writes via JPA repositories", "JDBC / SQL")
 Rel(api, osrm, "Requests multi-stop road distances & durations", "HTTPS / JSON")
 Rel(api, ruc, "Validates merchant fiscal status", "HTTPS / JSON")
