@@ -1,5 +1,5 @@
 <div align="center">
-
+<br>
   <img src="../assets/upc-logo.png" alt="UPC Logo" width="120"/>
 
   <br><br>
@@ -38,16 +38,8 @@
         <td style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Capillo Lema, Mía Valentina</td>
       </tr>
       <tr style="border: none !important; background: transparent !important;">
-        <td style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">U20221A525</td>
-        <td style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Pardo Chumpitazi, Kevin Patrick</td>
-      </tr>
-      <tr style="border: none !important; background: transparent !important;">
         <td style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">U20221B756</td>
         <td style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Becerra Durand, Sebastian Uriel</td>
-      </tr>
-      <tr style="border: none !important; background: transparent !important;">
-        <td style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">U20231B331</td>
-        <td style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Miranda Romero, Sergio Luis</td>
       </tr>
       <tr style="border: none !important; background: transparent !important;">
         <td style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">U202124030</td>
@@ -315,8 +307,8 @@ El curso contribuye al cumplimiento del Student Outcome ABET:
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---------------------|----------------------|--------------|
-| **Comunica oralmente con efectividad a diferentes rangos de audiencia.** | **Capillo Lema, Mía Valentina** <br> **AV1:** Entrevisté a los usuarios del Segmento 1 adaptando mis preguntas a un lenguaje sencillo, y presenté las ideas clave de mi trabajo de forma clara y directa. <br> **TB1:** Sustenté ante el docente y el equipo las decisiones de experiencia de usuario, prototipado interactivo y arquitectura de la información aplicadas a las vistas de los segmentos objetivo. <br> **AV2:** Conduje sesiones de validación de usabilidad con usuarios representativos, guiando la ejecución de flujos interactivos mediante instrucciones claras y libres de tecnicismos. <br><br> **Pardo Chumpitazi, Kevin Patrick** <br> **AV1:** Conduje las sesiones de alineamiento técnico para definir la arquitectura de GitFlow y el uso de Conventional Commits, transmitiendo de manera clara las directrices de control de versiones y estándares de documentación al equipo. <br> **TB1:** Expuse la estrategia de configuración del entorno de desarrollo, el despliegue continuo en la nube para la Landing Page y la aplicación web, y lideré la coordinación oral de los entregables del Sprint 2. <br> **AV2:** Sustenté la integración entre la aplicación frontend en Angular y los servicios RESTful en Spring Boot, comunicando la trazabilidad técnica de los repositorios y releases durante la revisión del Sprint 3. <br><br> **Becerra Durand, Sebastian Uriel** <br> **AV1:** Conduje la entrevista cualitativa a Laura Gamarra (Entrevista 2) en el Capítulo 2, adaptando el cuestionario a un lenguaje claro y recopilando de forma directa sus hábitos de compra, sensibilidad de precios y fricciones de movilidad. <br> **TB1:** Presenté en la exposición síncrona el funcionamiento de las vistas orientadas al segmento de comerciantes minoristas y la implementación del soporte de internacionalización (i18n). <br> **AV2:** Ejecuté entrevistas de validación con comerciantes locales, explicando de forma accesible el uso del módulo de inventario y ofertas relámpago para recoger retroalimentación directa. <br><br> **Casós Torre, Miguel André** <br> **AV1:** Participé en la discusión y explicación de decisiones relacionadas con el diseño y la arquitectura de Preciazo, comunicando al equipo los criterios utilizados para organizar los Bounded Contexts y representar la solución mediante diagramas técnicos. <br> **TB1:** Expliqué la evolución del modelado táctico de Domain-Driven Design y el desacoplamiento de componentes durante la sustentación de la etapa TB1. <br> **AV2:** Sustenté la arquitectura por capas de los Bounded Contexts en el servidor backend y la exposición de contratos de servicio durante la demostración técnica. <br><br> **Miranda Romero, Sergio Luis** <br> **AV1:** Participé activamente en la discusión y alineamiento en equipo sobre la presentación del proyecto, transmitiendo las ideas clave del Capítulo 3 y aportando retroalimentación para estructurar una narrativa clara y coherente para la exposición. <br> **TB1:** Expuse la priorización del Sprint Backlog 2 y demostré la navegación de las vistas del comprador independiente integradas durante el segundo sprint. <br> **AV2:** Comuniqué los resultados de las pruebas funcionales de extremo a extremo y la correspondencia de los flujos implementados frente a los criterios de aceptación en Gherkin. | **AV1:** Durante AV1, el equipo fortaleció su capacidad para comunicar ideas y decisiones del proyecto de manera clara, adaptando la explicación según el contexto y la audiencia. <br><br> **TB1:** Durante TB1, el equipo consolidó su desenvolvimiento en la sustentación oral del prototipo funcional y de la arquitectura frontend, transmitiendo tanto el valor comercial para los usuarios como los fundamentos de ingeniería aplicados en el Sprint 2. <br><br> **AV2:** Durante AV2, el equipo demostró solvencia comunicativa frente a audiencias mixtas: empleó un lenguaje empático y accesible durante las entrevistas de validación con compradores y bodegueros, y utilizó precisión técnica al sustentar la integración de los Web Services y la arquitectura DDD. |
-| **Comunica por escrito con efectividad a diferentes rangos de audiencia.** | **Capillo Lema, Mía Valentina** <br> **AV1:** Redacté el resumen de las entrevistas, estructuré la documentación técnica con diagramas de Wireflow y User Flow, y usé mensajes de Git claros para coordinar el avance del repositorio. <br> **TB1:** Documenté la evolución de los mockups de alta fidelidad y las pautas de diseño responsivo del Capítulo 4, asegurando coherencia visual en el informe técnico. <br> **AV2:** Estructuré el protocolo de tareas para las entrevistas de validación y registré los hallazgos de evaluación heurística bajo el estándar de severidad establecido. <br><br> **Pardo Chumpitazi, Kevin Patrick** <br> **AV1:** Elaboré y estandaricé las plantillas técnicas del informe, supervisando la trazabilidad de los commits, el orden formal del Registro de Versiones y la rigurosidad conceptual entre el problema del negocio y la arquitectura propuesta. <br> **TB1:** Redacté la planificación, métricas y evidencias de despliegue del Sprint 2 en el Capítulo 5, estandarizando las tablas de control de versiones y el cumplimiento de estilo del documento. <br> **AV2:** Documenté la gestión de configuración de los cuatro repositorios del proyecto, reformulé los Sprint Goals bajo el estándar de Scrum.org y consolidé la evidencia de ejecución del Sprint 3. <br><br> **Becerra Durand, Sebastian Uriel** <br> **AV1:** Redacté y documenté la bitácora y resumen de la entrevista 2 en la sección 2.2.2 del Capítulo 2, estructurando las respuestas empíricas para el análisis de requisitos del segmento de compradores. <br> **TB1:** Documenté los diccionarios de traducción i18n (inglés y español) y las evidencias de accesibilidad web (a11y) implementadas en la plataforma. <br> **AV2:** Redacté las bitácoras de las entrevistas de validación del segmento minorista en la sección 5.3.2, sintetizando las observaciones de usabilidad reportadas por los usuarios. <br><br> **Casós Torre, Miguel André** <br> **AV1:** Participé en la elaboración y revisión de documentación técnica del proyecto, incluyendo Domain-Driven Design, arquitectura C4, diagramas de clases y diseño de base de datos, procurando mantener una redacción clara y coherente entre los artefactos. <br> **TB1:** Refiné la documentación de los diagramas de clases UML y el modelo relacional por Bounded Context con identificadores `BIGINT` en el Capítulo 4. <br> **AV2:** Reorganicé la especificación arquitectónica priorizando los Bounded Contexts Core, de Soporte y Genéricos, e incorporé los diagramas C4 de componentes detallados y la documentación OpenAPI/Swagger. <br><br> **Miranda Romero, Sergio Luis** <br> **AV1:** Redacté la especificación de requisitos del Capítulo 3 (historias de usuario, Impact Mapping y Product Backlog), adaptando el lenguaje mediante el estándar Gherkin para los desarrolladores y una redacción clara orientada al negocio para los stakeholders. <br> **TB1:** Desglosé y documenté las tareas técnicas del Sprint Backlog 2 en Trello y en las tablas de seguimiento del Capítulo 5. <br> **AV2:** Reordené las User Stories y Technical Stories según la jerarquía de Bounded Contexts y documenté el desglose de tareas estimadas del Sprint Backlog 3. | **AV1:** Durante AV1, el equipo aplicó comunicación escrita para documentar requisitos, decisiones de diseño y arquitectura, manteniendo consistencia entre el informe y los artefactos técnicos desarrollados. <br><br> **TB1:** Durante TB1, el equipo perfeccionó la trazabilidad escrita entre los artefactos de diseño UX/UI, la planificación ágil por Sprints y la evidencia de commits bajo Conventional Commits. <br><br> **AV2:** Durante AV2, el equipo estandarizó rigurosamente la terminología de ingeniería de software, documentó contratos de API RESTful con OpenAPI para desarrolladores y redactó reportes de validación heurística comprensibles para todo tipo de stakeholders. |
+| **Comunica oralmente con efectividad a diferentes rangos de audiencia.** | **Capillo Lema, Mía Valentina** <br> **AV1:** Entrevisté a los usuarios del Segmento 1 adaptando mis preguntas a un lenguaje sencillo, y presenté las ideas clave de mi trabajo de forma clara y directa. <br> **TB1:** Sustenté ante el docente y el equipo las decisiones de experiencia de usuario, prototipado interactivo y arquitectura de la información aplicadas a las vistas de los segmentos objetivo. <br> **AV2:** Conduje sesiones de validación de usabilidad con usuarios representativos, guiando la ejecución de flujos interactivos mediante instrucciones claras y libres de tecnicismos. <br> **TB2** Participé en la presentación de la evolución final de Preciazo, explicando las funcionalidades implementadas en la Web Application y las decisiones de diseño de la interfaz, adaptando la exposición para comunicar tanto el valor de la solución como sus aspectos técnicos.<br><br> **Pardo Chumpitazi, Kevin Patrick** <br> **AV1:** Conduje las sesiones de alineamiento técnico para definir la arquitectura de GitFlow y el uso de Conventional Commits, transmitiendo de manera clara las directrices de control de versiones y estándares de documentación al equipo. <br> **TB1:** Expuse la estrategia de configuración del entorno de desarrollo, el despliegue continuo en la nube para la Landing Page y la aplicación web, y lideré la coordinación oral de los entregables del Sprint 2. <br> **AV2:** Sustenté la integración entre la aplicación frontend en Angular y los servicios RESTful en Spring Boot, comunicando la trazabilidad técnica de los repositorios y releases durante la revisión del Sprint 3. <br><br> **Becerra Durand, Sebastian Uriel** <br> **AV1:** Conduje la entrevista cualitativa a Laura Gamarra (Entrevista 2) en el Capítulo 2, adaptando el cuestionario a un lenguaje claro y recopilando de forma directa sus hábitos de compra, sensibilidad de precios y fricciones de movilidad. <br> **TB1:** Presenté en la exposición síncrona el funcionamiento de las vistas orientadas al segmento de comerciantes minoristas y la implementación del soporte de internacionalización (i18n). <br> **AV2:** Ejecuté entrevistas de validación con comerciantes locales, explicando de forma accesible el uso del módulo de inventario y ofertas relámpago para recoger retroalimentación directa. <br><br> **Casós Torre, Miguel André** <br> **AV1:** Participé en la discusión y explicación de decisiones relacionadas con el diseño y la arquitectura de Preciazo, comunicando al equipo los criterios utilizados para organizar los Bounded Contexts y representar la solución mediante diagramas técnicos. <br> **TB1:** Expliqué la evolución del modelado táctico de Domain-Driven Design y el desacoplamiento de componentes durante la sustentación de la etapa TB1. <br> **AV2:** Sustenté la arquitectura por capas de los Bounded Contexts en el servidor backend y la exposición de contratos de servicio durante la demostración técnica. <br><br> **Miranda Romero, Sergio Luis** <br> **AV1:** Participé activamente en la discusión y alineamiento en equipo sobre la presentación del proyecto, transmitiendo las ideas clave del Capítulo 3 y aportando retroalimentación para estructurar una narrativa clara y coherente para la exposición. <br> **TB1:** Expuse la priorización del Sprint Backlog 2 y demostré la navegación de las vistas del comprador independiente integradas durante el segundo sprint. <br> **AV2:** Comuniqué los resultados de las pruebas funcionales de extremo a extremo y la correspondencia de los flujos implementados frente a los criterios de aceptación en Gherkin. | **AV1:** Durante AV1, el equipo fortaleció su capacidad para comunicar ideas y decisiones del proyecto de manera clara, adaptando la explicación según el contexto y la audiencia. <br><br> **TB1:** Durante TB1, el equipo consolidó su desenvolvimiento en la sustentación oral del prototipo funcional y de la arquitectura frontend, transmitiendo tanto el valor comercial para los usuarios como los fundamentos de ingeniería aplicados en el Sprint 2. <br><br> **AV2:** Durante AV2, el equipo demostró solvencia comunicativa frente a audiencias mixtas: empleó un lenguaje empático y accesible durante las entrevistas de validación con compradores y bodegueros, y utilizó precisión técnica al sustentar la integración de los Web Services y la arquitectura DDD. |
+| **Comunica por escrito con efectividad a diferentes rangos de audiencia.** | **Capillo Lema, Mía Valentina** <br> **AV1:** Redacté el resumen de las entrevistas, estructuré la documentación técnica con diagramas de Wireflow y User Flow, y usé mensajes de Git claros para coordinar el avance del repositorio. <br> **TB1:** Documenté la evolución de los mockups de alta fidelidad y las pautas de diseño responsivo del Capítulo 4, asegurando coherencia visual en el informe técnico. <br> **AV2:** Estructuré el protocolo de tareas para las entrevistas de validación y registré los hallazgos de evaluación heurística bajo el estándar de severidad establecido. <br> **TB2** Contribuí a la actualización y revisión de la documentación final del proyecto, incorporando ajustes en los artefactos de implementación y manteniendo coherencia entre las funcionalidades desarrolladas, la experiencia de usuario y la documentación presentada. <br><br> **Pardo Chumpitazi, Kevin Patrick** <br> **AV1:** Elaboré y estandaricé las plantillas técnicas del informe, supervisando la trazabilidad de los commits, el orden formal del Registro de Versiones y la rigurosidad conceptual entre el problema del negocio y la arquitectura propuesta. <br> **TB1:** Redacté la planificación, métricas y evidencias de despliegue del Sprint 2 en el Capítulo 5, estandarizando las tablas de control de versiones y el cumplimiento de estilo del documento. <br> **AV2:** Documenté la gestión de configuración de los cuatro repositorios del proyecto, reformulé los Sprint Goals bajo el estándar de Scrum.org y consolidé la evidencia de ejecución del Sprint 3. <br><br> **Becerra Durand, Sebastian Uriel** <br> **AV1:** Redacté y documenté la bitácora y resumen de la entrevista 2 en la sección 2.2.2 del Capítulo 2, estructurando las respuestas empíricas para el análisis de requisitos del segmento de compradores. <br> **TB1:** Documenté los diccionarios de traducción i18n (inglés y español) y las evidencias de accesibilidad web (a11y) implementadas en la plataforma. <br> **AV2:** Redacté las bitácoras de las entrevistas de validación del segmento minorista en la sección 5.3.2, sintetizando las observaciones de usabilidad reportadas por los usuarios. <br><br> **Casós Torre, Miguel André** <br> **AV1:** Participé en la elaboración y revisión de documentación técnica del proyecto, incluyendo Domain-Driven Design, arquitectura C4, diagramas de clases y diseño de base de datos, procurando mantener una redacción clara y coherente entre los artefactos. <br> **TB1:** Refiné la documentación de los diagramas de clases UML y el modelo relacional por Bounded Context con identificadores `BIGINT` en el Capítulo 4. <br> **AV2:** Reorganicé la especificación arquitectónica priorizando los Bounded Contexts Core, de Soporte y Genéricos, e incorporé los diagramas C4 de componentes detallados y la documentación OpenAPI/Swagger. <br><br> **Miranda Romero, Sergio Luis** <br> **AV1:** Redacté la especificación de requisitos del Capítulo 3 (historias de usuario, Impact Mapping y Product Backlog), adaptando el lenguaje mediante el estándar Gherkin para los desarrolladores y una redacción clara orientada al negocio para los stakeholders. <br> **TB1:** Desglosé y documenté las tareas técnicas del Sprint Backlog 2 en Trello y en las tablas de seguimiento del Capítulo 5. <br> **AV2:** Reordené las User Stories y Technical Stories según la jerarquía de Bounded Contexts y documenté el desglose de tareas estimadas del Sprint Backlog 3. | **AV1:** Durante AV1, el equipo aplicó comunicación escrita para documentar requisitos, decisiones de diseño y arquitectura, manteniendo consistencia entre el informe y los artefactos técnicos desarrollados. <br><br> **TB1:** Durante TB1, el equipo perfeccionó la trazabilidad escrita entre los artefactos de diseño UX/UI, la planificación ágil por Sprints y la evidencia de commits bajo Conventional Commits. <br><br> **AV2:** Durante AV2, el equipo estandarizó rigurosamente la terminología de ingeniería de software, documentó contratos de API RESTful con OpenAPI para desarrolladores y redactó reportes de validación heurística comprensibles para todo tipo de stakeholders. |
 
 ---
 
@@ -2644,6 +2636,7 @@ Se presentan los entornos y herramientas seleccionadas para las fases de gestió
 | Herramienta / Plataforma | Propósito | Enlace / Ruta de Acceso |
 | :--- | :--- | :--- |
 | **GitHub Pages** | Alojamiento e integración continua nativa para el despliegue del sitio web estático de la Landing Page. | [https://pages.github.com](https://pages.github.com) |
+| **Microsoft Azure – Azure Static Web Apps** | AAlojamiento y despliegue de la Landing Page y la aplicación frontend mediante servicios cloud de Azure. | [https://azure.microsoft.com/es-mx/pricing/purchase-options/azure-account/search/?ef_id=_k_CjwKCAiAt6_YBhA7EiwAeGntHHgHyZ3AwMNu7LOOqlPafXBbWtI8hosp-k9PtakC1y5rNdwlaKJvsRoCFucQAvD_BwE_k_&OCID=AIDcmm5onu3ka9_SEM__k_CjwKCAiAt6_YBhA7EiwAeGntHHgHyZ3AwMNu7LOOqlPafXBbWtI8hosp-k9PtakC1y5rNdwlaKJvsRoCFucQAvD_BwE_k_&gad_source=1&gad_campaignid=23501189733&gbraid=0AAAAADcJh_uNsxirtIFHfxn7yO7nqy-3W&gclid=CjwKCAiAt6_YBhA7EiwAeGntHHgHyZ3AwMNu7LOOqlPafXBbWtI8hosp-k9PtakC1y5rNdwlaKJvsRoCFucQAvD_BwE](https://azure.microsoft.com/es-mx/pricing/purchase-options/azure-account/search/?ef_id=_k_CjwKCAiAt6_YBhA7EiwAeGntHHgHyZ3AwMNu7LOOqlPafXBbWtI8hosp-k9PtakC1y5rNdwlaKJvsRoCFucQAvD_BwE_k_&OCID=AIDcmm5onu3ka9_SEM__k_CjwKCAiAt6_YBhA7EiwAeGntHHgHyZ3AwMNu7LOOqlPafXBbWtI8hosp-k9PtakC1y5rNdwlaKJvsRoCFucQAvD_BwE_k_&gad_source=1&gad_campaignid=23501189733&gbraid=0AAAAADcJh_uNsxirtIFHfxn7yO7nqy-3W&gclid=CjwKCAiAt6_YBhA7EiwAeGntHHgHyZ3AwMNu7LOOqlPafXBbWtI8hosp-k9PtakC1y5rNdwlaKJvsRoCFucQAvD_BwE) |
 
 <br>
 
@@ -2703,7 +2696,7 @@ Se establecen guías de estilo oficiales para asegurar la consistencia, legibili
 
 ### 5.1.4. Software Deployment Configuration
 
-El sitio web de la Landing Page se despliega mediante el servicio **GitHub Pages**, aprovechando la infraestructura nativa de GitHub para servir archivos estáticos directamente desde el repositorio del proyecto.
+Los artefactos web de Preciazo se despliegan mediante servicios de Microsoft Azure, utilizando Azure Static Web Apps para el alojamiento de la Landing Page y la aplicación frontend, y Azure App Service para la publicación de los servicios RESTful del backend. La configuración de despliegue contempla la automatización de la publicación de los artefactos a partir de los repositorios de código fuente y los flujos de integración establecidos para el proyecto.
 
 **Tabla de Configuración de Despliegue**
 
@@ -2713,11 +2706,11 @@ El sitio web de la Landing Page se despliega mediante el servicio **GitHub Pages
 | **Frontend Web Application** | Azure Static Web Apps | Compilación de producción en Angular vía GitHub Actions desde `main` | [https://preciazo-web-app.azurewebsites.net](https://preciazo-web-app.azurewebsites.net) |
 | **RESTful Web Services** | Azure App Service (Linux / Java 25) | Empaquetado Maven (`.jar`) y publicación en el grupo de recursos `rg-preciazo` | [https://preciazo-platform-api.azurewebsites.net](https://preciazo-platform-api.azurewebsites.net) |
 
-#### Flujo de Configuración en GitHub Pages:
-1. **Habilitación del Servicio**: Acceso a la configuración del repositorio (*Settings > Pages*) en `preciazo-landing-page`.
-2. **Selección de Rama Fuente (Source)**: Definición de la rama `main` y directorio `/root` como origen del despliegue público.
-3. **Automatización del Despliegue**: Integración mediante GitHub Actions para compilar y publicar automáticamente los cambios tras cada merge confirmado.
-4. **Configuración de Seguridad**: Habilitación forzada del protocolo criptográfico seguro HTTPS para proteger la navegación de los visitantes.
+#### Flujo de Configuración en Azure:
+1. **Landing Page**: Publicación del sitio web estático mediante el servicio de alojamiento configurado en Microsoft Azure..
+2. **Frontend Web Application**: Compilación y publicación de la aplicación Angular mediante Azure Static Web Apps, integrando el flujo de despliegue asociado al repositorio del proyecto.
+3. **RESTful Web Services**: Publicación del backend desarrollado en Spring Boot mediante Azure App Service, permitiendo el acceso a los endpoints expuestos por la plataforma.
+4. **Acceso seguro**: Utilización de conexiones HTTPS en los endpoints y aplicaciones desplegados, conforme a la configuración de los servicios cloud utilizados.
 
 ## 5.2. Landing Page, Services & Applications Implementation
 
@@ -2909,7 +2902,7 @@ Durante el Sprint 2, los avances en el informe y el código fuente se registraro
 
 * **Repositorio de Reporte e Informe:** [https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-report](https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-report)
 * **Repositorio de la Plataforma Web / Frontend (preciazo-web-app):** [https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-web-app](https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-web-app) 
-* **Repositorio de la Landing Page (PeruTech-Landing-Page):** [https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-landing-page](https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-landing-page)
+* **Repositorio de la Landing Page (preciazo-landing-page):** [https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-landing-page](https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-landing-page)
 
 | Integrante (Usuario Git) | Hash de Commit | Mensaje de Confirmación | Descripción del Aporte Técnico |
 | :--- | :---: | :--- | :--- |
@@ -3097,7 +3090,7 @@ El Sprint 4 corresponde al entregable final (**TB2 — Release Review**), enfoca
 | **Time** | 07:00 PM (GMT -5) |
 | **Location** | Reunión virtual síncrona vía Google Meet |
 | **Prepared By** | Casós Torre, Miguel André |
-| **Attendees (to planning meeting)** | Becerra Durand, Sebastian Uriel / Capillo Lema, Mía Valentina / Casós Torre, Miguel André / Miranda Romero, Sergio Luis / Pardo Chumpitazi, Kevin Patrick |
+| **Attendees (to planning meeting)** | Becerra Durand, Sebastian Uriel / Capillo Lema, Mía Valentina / Casós Torre, Miguel André|
 | **Sprint 3 Review Summary** | Se validó el arranque del backend Spring Boot y el primer flujo de listas de compra; el docente observó la necesidad de completar IAM/JWT, exponer el resto de contextos en el API, sacar nuevas versiones de Landing Page y Web App integradas, y subsanar Carátula, Hypothesis Statements en español, C4 por Bounded Context, Sprint Goals/Backlogs y Anexos. |
 | **Sprint 3 Retrospective Summary** | Se acordó alinear cada Bounded Context al patrón DDD/CQRS de *Learning Center Platform*, exigir tareas de 4 a 8 horas en el backlog y verificar cada entrega mediante pruebas automatizadas (`mvnw clean verify` y `ng build`). |
 | **Sprint 4 Goal** | **Nuestro enfoque está en** entregar la experiencia integrada de extremo a extremo de Preciazo para que compradores y comerciantes operen con cuentas reales, comparación de precios, rutas optimizadas y gestión comercial en producción.<br>**Creemos que entrega** ahorro verificable en la canasta básica, rutas realistas en Lima Metropolitana y control ágil de inventario y promociones **a** compradores independientes y comerciantes minoristas.<br>**Esto se confirmará cuando** un usuario pueda ingresar desde la Landing Page bilingüe hacia la aplicación web, autenticarse con su rol de segmento, gestionar listas con presupuesto, comparar canastas, optimizar rutas con OSRM y administrar su tienda conectándose al API RESTful documentado. |
@@ -3108,29 +3101,42 @@ El Sprint 4 corresponde al entregable final (**TB2 — Release Review**), enfoca
 
 | Team Member (Last Name, First Name) | GitHub Username | IAM & Backend API (7 BCs) | Frontend HTTP & i18n | Landing v3.0.0 & CTAs | C4, Report & Releases |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Casós Torre, Miguel André** | `mcasos` | **L** | C | C | **L** |
-| **Pardo Chumpitazi, Kevin Patrick** | `Kevinyin11` | C | **L** | C | C |
-| **Miranda Romero, Sergio Luis** | `dym4njiroo` | C | C | **L** | C |
-| **Becerra Durand, Sebastian Uriel** | `sebasdev28` | C | C | C | C |
-| **Capillo Lema, Mía Valentina** | `MiaCL-5` | C | C | C | C |
+| **Casós Torre, Miguel André** | `mcasos` | **L** | C | C | **L** |`Kevinyin11` | C | **L** | C | C |
+| **Becerra Durand, Sebastian Uriel** | `sebasdev28` | C | C | **L** | C |
+| **Capillo Lema, Mía Valentina** | `MiaCL-5` | C | **L** | C | C |
 
 #### 5.2.4.3. Sprint Backlog 4
 
 | Sprint # | Sprint 4 | | | | | | |
 | :--- | :--- | :---: | :--- | :--- | :---: | :--- | :---: |
 | **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status (To-Do / In-Process / To-Review / Done)** |
-| **US06** | Autenticación segura por segmento | T01 | Dominio y persistencia IAM | Implementación de agregados `User`/`Role`, adaptadores JPA y hashing `BCrypt` en `iam`. | 6 | Casós Torre, Miguel André | Done |
-| **US06** | Autenticación segura por segmento | T02 | Filtro JWT, CORS y seeding | Implementación de `JwtTokenService`, `BearerAuthorizationRequestFilter`, CORS y sembrado de cuentas demo. | 6 | Casós Torre, Miguel André | Done |
-| **US09 / US10** | Ítems y presupuesto de lista | T03 | Endpoints de ítems y presupuesto | Implementación de CRUD `/items` y `GET/PATCH /budget` con validación de propietario JWT. | 5 | Casós Torre, Miguel André | Done |
-| **US09 / US10** | Ítems y presupuesto de lista | T04 | Integración de Mis Listas en Angular | Conexión de `Lists` a `PreciazoApiService` con persistencia de presupuesto e ítems. | 5 | Pardo Chumpitazi, Kevin Patrick | Done |
-| **US13 / US19** | Comparador y rutas OSRM | T05 | API de Catálogo y Comparador | Exposición de `/api/v1/catalog/products`, `/stores`, `/deals` y `/compare`. | 6 | Casós Torre, Miguel André | Done |
-| **US13 / US19** | Comparador y rutas OSRM | T06 | Integración externa OSRM | Implementación de `OsrmRoutingClient` y `POST /api/v1/routes/optimize` con fallback Haversine. | 5 | Casós Torre, Miguel André | Done |
-| **US21 / US27** | Portal del Comerciante y Verificación | T07 | APIs Merchant, Verification y Analytics | Exposición de `/api/v1/merchant/*`, `/api/v1/verifications/*` y `/api/v1/analytics/merchant-summary`. | 6 | Becerra Durand, Sebastian Uriel | Done |
-| **US21 / US27** | Portal del Comerciante y Verificación | T08 | Integración Frontend, i18n y T&C | Integración de `HttpClient`, `authInterceptor`, i18n (`en_US`/`es_419`), ARIA y Términos ACM/IEEE-CIP. | 6 | Pardo Chumpitazi, Kevin Patrick | Done |
-| **US01 / US02** | Nueva versión de Landing Page | T09 | Soporte bilingüe y CTAs a Web App | Actualización de `preciazo-landing-page` a `en_US` por defecto, toggle `es_419` y CTAs por segmento. | 5 | Miranda Romero, Sergio Luis | Done |
-| **US01 / US02** | Nueva versión de Landing Page | T10 | Videos incrustados y Términos | Inserción de sección de videos YouTube y modal accesible de Términos y Condiciones. | 4 | Capillo Lema, Mía Valentina | Done |
-| **TS07** | Pruebas automatizadas y QA | T11 | Suite E2E Backend y build Angular | Implementación de `PreciazoEndToEndApiTest` (30 pruebas en Java 27) y verificación `ng build`. | 5 | Casós Torre, Miguel André | Done |
-| **TS07** | Pruebas automatizadas y QA | T12 | Subsanación integral del Informe y C4 | Corrección de Carátula, hipótesis en español, 7 diagramas C4 por contexto y Anexos. | 5 | Casós Torre, Miguel André | Done |
+| **US06** | Autenticación y acceso | T01 | Dominio y persistencia IAM | Implementación de usuarios, roles, persistencia JPA y almacenamiento seguro de contraseñas mediante BCrypt. | 6 | Casós Torre, Miguel André | Done |
+| **US06** | Autenticación y acceso | T02 | Autenticación JWT y control de acceso | Implementación de emisión y validación de JWT, filtro Bearer, configuración CORS y cuentas de prueba por segmento. | 6 | Casós Torre, Miguel André | Done |
+| **US09** | Agregado de ítems a la lista | T03 | API para gestión de ítems | Implementación de operaciones para agregar, actualizar y eliminar productos asociados a una lista de compras. | 5 | Casós Torre, Miguel André | Done |
+| **US09** | Agregado de ítems a la lista | T04 | Integración de ítems en Angular | Conexión de la vista Mis Listas con los endpoints REST para persistir los productos agregados por el comprador. | 5 | Pardo Chumpitazi, Kevin Patrick | Done |
+| **US10** | Fijación de presupuesto límite | T05 | API para presupuesto de lista | Implementación de consulta y actualización del presupuesto límite con validación de montos y propietario autenticado. | 5 | Casós Torre, Miguel André | Done |
+| **US10** | Fijación de presupuesto límite | T06 | Integración de presupuesto en Frontend | Conexión del presupuesto de la lista con el API y actualización de la interfaz según el valor persistido. | 4 | Pardo Chumpitazi, Kevin Patrick | Done |
+| **US13** | Comparativa multiestablecimiento | T07 | API de catálogo y comparación | Implementación de consultas de productos, establecimientos, ofertas y comparación del costo total de la canasta. | 6 | Casós Torre, Miguel André | Done |
+| **US13** | Comparativa multiestablecimiento | T08 | Integración de comparación en Angular | Conexión de la vista Comparar Precios con el servicio REST y presentación de resultados por establecimiento. | 5 | Pardo Chumpitazi, Kevin Patrick | Done |
+| **US14** | Cálculo de ruta de compra eficiente | T09 | Integración del servicio externo OSRM | Implementación de `OsrmRoutingClient` y del endpoint de optimización de rutas con alternativa de cálculo Haversine. | 5 | Casós Torre, Miguel André | Done |
+| **US14** | Cálculo de ruta de compra eficiente | T10 | Integración de ruta en Frontend | Conexión de la vista Ruta con el servicio de optimización y presentación de las paradas resultantes. | 5 | Pardo Chumpitazi, Kevin Patrick | Done |
+| **US21** | Registro y afiliación de tienda | T11 | API de perfil del establecimiento | Implementación de consulta y actualización de la información asociada al establecimiento del comerciante autenticado. | 6 | Becerra Durand, Sebastian Uriel | Done |
+| **US21** | Registro y afiliación de tienda | T12 | Integración de datos del establecimiento | Conexión de la vista Datos de Tienda con el API de Merchant Management para consultar y actualizar información comercial. | 5 | Pardo Chumpitazi, Kevin Patrick | Done |
+| **US27** | Panel de rendimiento comercial | T13 | API de métricas del comerciante | Implementación del endpoint de resumen analítico para consultar métricas asociadas al establecimiento. | 6 | Becerra Durand, Sebastian Uriel | Done |
+| **US27** | Panel de rendimiento comercial | T14 | Integración del Dashboard comercial | Conexión del panel de métricas con el API de Analytics and Engagement y presentación de indicadores del establecimiento. | 5 | Pardo Chumpitazi, Kevin Patrick | Done |
+| **US01** | Landing: Propuesta de valor | T15 | Actualización bilingüe de propuesta de valor | Actualización de contenidos de la Landing Page utilizando inglés `en_US` por defecto y español `es_419` como idioma alternativo. | 5 | Miranda Romero, Sergio Luis | Done |
+| **US01** | Landing: Propuesta de valor | T16 | Validación visual y accesibilidad de Landing | Revisión de contenido, adaptabilidad, atributos ARIA y consistencia de la nueva versión de la Landing Page. | 4 | Capillo Lema, Mía Valentina | Done |
+| **US02** | Landing: Segmentos objetivo | T17 | CTAs diferenciados por segmento | Actualización de los llamados a la acción para Comprador Independiente y Comerciante Minorista con redirección hacia la aplicación web. | 5 | Miranda Romero, Sergio Luis | Done |
+| **US02** | Landing: Segmentos objetivo | T18 | Validación de navegación por segmento | Verificación del flujo desde cada perfil de la Landing Page hacia la experiencia correspondiente en la aplicación web. | 4 | Capillo Lema, Mía Valentina | Done |
+
+Las User Stories seleccionadas para el Sprint 4 fueron descompuestas individualmente
+en Engineering Tasks con estimaciones comprendidas entre 4 y 6 horas. Esta
+descomposición permite identificar de manera explícita el trabajo necesario para
+completar cada historia y facilita su seguimiento durante la iteración.
+
+Las historias incluidas en el Sprint corresponden a **34 Story Points**, manteniendo
+consistencia con la velocidad y la suma de Story Points establecidas durante el Sprint
+Planning 4.
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
@@ -4025,17 +4031,83 @@ En esta sección se documenta el **Video About-the-Team** del equipo **PeruTech*
 
 <div style="page-break-before: always;"></div>
 
+<div style="page-break-before: always;"></div>
+
 ## Anexo G — Usuarios de Prueba por Segmento Objetivo
 
-Las siguientes cuentas de prueba se siembran automáticamente al iniciar `preciazo-platform` (`ApplicationReadyEventHandler`) y permiten validar todos los flujos protegidos por JWT tanto desde la **Web Application** como desde **Swagger UI** (`POST /api/v1/authentication/sign-in`):
+Con el propósito de facilitar la evaluación funcional de **Preciazo**, se proporcionan
+cuentas de prueba correspondientes a cada uno de los segmentos objetivo definidos
+para el producto.
 
-| Segmento Objetivo | Rol IAM | Nombre Completo | Correo Electrónico | Contraseña de Prueba | Vistas / Endpoints habilitados |
+Estas cuentas permiten comprobar los flujos principales de la **Frontend Web
+Application** y los servicios protegidos mediante autenticación JWT.
+
+### Acceso a la aplicación
+
+**Frontend Web Application:**  
+[https://preciazo-web-app.azurewebsites.net](https://preciazo-web-app.azurewebsites.net)
+
+### Credenciales por segmento objetivo
+
+| Segmento objetivo | Rol | Usuario de prueba | Correo electrónico | Contraseña | Funcionalidades principales |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Segmento 1: Comprador Independiente** | `ROLE_BUYER` | Carlos Mendoza | `carlos.mendoza@preciazo.pe` | `Preciazo2026!` | `/home`, `/lists`, `/compare`, `/route`, `/verification` y endpoints `/shopping-lists`, `/routes/optimize`, `/verifications` |
-| **Segmento 2: Comerciante Minorista** | `ROLE_MERCHANT` | Alberto Ramos | `alberto.ramos@preciazo.pe` | `Preciazo2026!` | `/merchant` (Métricas, Inventario, Promociones, Datos) y endpoints `/merchant/*`, `/analytics/merchant-summary` |
-| **Administrador de Plataforma** | `ROLE_ADMIN`, `ROLE_BUYER`, `ROLE_MERCHANT` | PeruTech Admin | `admin@preciazo.pe` | `Preciazo2026!` | Acceso completo a ambos portales y consulta de directorio `/api/v1/users` |
+| **Segmento 1: Comprador Independiente** | `ROLE_BUYER` | Carlos Mendoza | `carlos.mendoza@preciazo.pe` | `Preciazo2026!` | Inicio del comprador, listas de compra, comparación de precios, planificación de ruta y verificación comunitaria. |
+| **Segmento 2: Comerciante Minorista** | `ROLE_MERCHANT` | Alberto Ramos | `alberto.ramos@preciazo.pe` | `Preciazo2026!` | Panel de métricas, gestión de inventario y precios, promociones y datos del establecimiento. |
 
-<div style="page-break-before: always;"></div>
+### Escenarios sugeridos de validación
+
+#### Segmento 1 — Comprador Independiente
+
+Para comprobar la experiencia correspondiente al Comprador Independiente, se puede
+iniciar sesión utilizando la cuenta:
+
+- **Correo:** `carlos.mendoza@preciazo.pe`
+- **Contraseña:** `Preciazo2026!`
+
+Una vez autenticado, se recomienda validar los siguientes flujos:
+
+1. Consultar la página de inicio del comprador.
+2. Crear o consultar una lista de compras.
+3. Agregar productos a una lista.
+4. Definir o modificar el presupuesto disponible.
+5. Comparar precios entre diferentes establecimientos.
+6. Consultar la ruta sugerida para realizar la compra.
+7. Participar en la verificación comunitaria de precios.
+
+#### Segmento 2 — Comerciante Minorista
+
+Para comprobar la experiencia correspondiente al Comerciante Minorista, se puede
+iniciar sesión utilizando la cuenta:
+
+- **Correo:** `alberto.ramos@preciazo.pe`
+- **Contraseña:** `Preciazo2026!`
+
+Una vez autenticado, se recomienda validar los siguientes flujos:
+
+1. Consultar el panel de métricas del establecimiento.
+2. Revisar el inventario registrado.
+3. Actualizar precios y disponibilidad de productos.
+4. Consultar y gestionar promociones.
+5. Registrar una nueva promoción.
+6. Consultar y actualizar los datos del establecimiento.
+
+### Cuenta técnica adicional
+
+La siguiente cuenta se mantiene únicamente para fines técnicos y administrativos.
+**No representa un segmento objetivo del modelo de negocio.**
+
+| Tipo de cuenta | Rol | Usuario | Correo electrónico | Contraseña | Alcance |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Administrador de Plataforma** | `ROLE_ADMIN`, `ROLE_BUYER`, `ROLE_MERCHANT` | PeruTech Admin | `admin@preciazo.pe` | `Preciazo2026!` | Acceso administrativo y validación técnica de funcionalidades protegidas. |
+
+### Consideraciones de uso
+
+Las credenciales presentadas corresponden exclusivamente a cuentas de prueba
+destinadas a demostración y evaluación académica.
+
+Los usuarios de prueba permiten comprobar la separación de funcionalidades por rol
+y verificar que cada segmento objetivo acceda únicamente a los flujos correspondientes
+a su experiencia dentro de Preciazo.
 
 ## Anexo H — Videos de Exposiciones
 
@@ -4044,5 +4116,5 @@ Las siguientes cuentas de prueba se siembran automáticamente al iniciar `precia
 | **AV1** | Exposición Avance 1 — Needfinding, Diseño UX y Landing Page | *Adjuntar enlace privado de Microsoft Stream (AV1)* |
 | **TB1** | Exposición Trabajo Parcial 1 — Frontend Web App y Landing Page v2 | *Adjuntar enlace privado de Microsoft Stream (TB1)* |
 | **AV2** | Exposición Avance 2 — RESTful Web Services, Validación Heurística y About the Product | [Ver video de navegación en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQCEOW9isi3LT7sIUmtoPLwAASmuwYzj-IDSyuesd5m1h3s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=0Pq9Zi) |
-| **TB2** | Exposición Final — Solución Integrada Full-Stack Preciazo (Release Review) | *Adjuntar enlace privado de Microsoft Stream (TB2)* |
-
+| **TB2** | Video About The Product | *[upc-pre-202620-1asi0729-7750-perutech-about-the-product-sprint-4.mp4](https://youtu.be/daIbHZxANSA)* |
+| **TB2** | Video About The Team | *[upc-pre-202620-1asi0729-7750-perutech-about-the-team-sprint-4.mp4](https://youtu.be/MHOhO8lf4zI)* |
