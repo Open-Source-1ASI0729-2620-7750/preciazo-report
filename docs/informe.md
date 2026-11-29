@@ -3083,8 +3083,6 @@ Durante el Sprint 3 se configuró y verificó el despliegue de los tres producto
 
 A lo largo del Sprint 3, los cinco integrantes del equipo registraron contribuciones activas en los repositorios de la organización `Open-Source-1ASI0729-2620-7750`, aplicando revisiones de Pull Requests y mensajes estandarizados bajo Conventional Commits para integrar el backend en Spring Boot, las actualizaciones del frontend en Angular y la documentación del informe.
 
-<!-- Coloca aquí la captura de GitHub Insights / Contributors del Sprint 3 -->
-<!-- ![Colaboración del equipo en GitHub durante el Sprint 3](../assets/sprint-3/github-insights-sprint3.png) -->
 
 ### 5.2.4. Sprint 4
 
@@ -3260,7 +3258,6 @@ A continuación, se presenta la documentación y evidencia de la sesión de vali
     * *Canales digitales e influencias:* `[Ej. Yape, WhatsApp, catálogos digitales]`
   * **Captura de evidencia:**
 
-    `![Evidencia Entrevista 2 Comprador](../assets/validacion/comprador_entrevista2.png)`
 
   * **Resumen de los principales aportes:**
     > `[Redactar un párrafo resumiendo la experiencia del usuario con las pantallas, su opinión sobre el control de presupuesto/modo compra y sus recomendaciones de mejora visual o funcional.]`
@@ -3284,7 +3281,6 @@ A continuación, se presenta la documentación y evidencia de la sesión de vali
     * *Canales digitales e influencias:* `[Ej. Redes sociales, billeteras digitales]`
   * **Captura de evidencia:**
 
-    `![Evidencia Entrevista 3 Comprador](../assets/validacion/comprador_entrevista3.png)`
 
   * **Resumen de los principales aportes:**
     > `[Redactar un párrafo resumiendo la validación de la interfaz por parte del usuario, su percepción sobre la verificación comunitaria y su calificación general de usabilidad.]`
@@ -3310,7 +3306,6 @@ A continuación, se presenta la documentación y evidencia de la sesión de vali
     * *Canales digitales e influencias:* `[Ej. Yape, Plin, WhatsApp Business]`
   * **Captura de evidencia:**
 
-    `![Evidencia Entrevista 1 Comerciante](../assets/validacion/comerciante_entrevista1.png)`
 
   * **Resumen de los principales aportes:**
     > `[Redactar un párrafo detallando qué tan fácil le resultó al comerciante entender el dashboard de métricas, el manejo de inventario con switches y qué ajustes sugirió para su trabajo diario.]`
@@ -3334,7 +3329,6 @@ A continuación, se presenta la documentación y evidencia de la sesión de vali
     * *Canales digitales e influencias:* `[Ej. Yape, redes sociales, grupos vecinales]`
   * **Captura de evidencia:**
 
-    `![Evidencia Entrevista 2 Comerciante](../assets/validacion/comerciante_entrevista2.png)`
 
   * **Resumen de los principales aportes:**
     > `[Redactar un párrafo detallando la reacción del comerciante ante el módulo de creación de promociones, la validación por RUC y el tiempo que estima que le tomaría usar la plataforma.]`
@@ -3358,7 +3352,6 @@ A continuación, se presenta la documentación y evidencia de la sesión de vali
     * *Canales digitales e influencias:* `[Ej. Yape, redes sociales (WhatsApp, TikTok, Facebook)]`
   * **Captura de evidencia:**
 
-    `![Evidencia Entrevista 3 Comerciante](../assets/validacion/comerciante_entrevista3.png)`
 
   * **Resumen de los principales aportes:**
     > `[Redactar un párrafo detallando la valoración general del comerciante sobre la utilidad del panel para atraer clientes de la zona y sus sugerencias finales sobre la interfaz.]`
