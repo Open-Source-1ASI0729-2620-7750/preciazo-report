@@ -3182,11 +3182,11 @@ Planning 4.
 
 * **Verificación automatizada del Backend (`preciazo-platform`, `mvnw clean package`, JDK 27 / release 25):** **35 pruebas ejecutadas, 0 fallos, 0 errores, 0 omitidos** (`BackendHttpTest`, `PreciazoEndToEndApiTest`, `MerchantAccessApiTest`, `AccountAccessPolicyTest`, `ShoppingListApiTest`, `ShoppingListTest`, `DomainEventPublisherTest`, `ProblemDetailTest`, `ResultTest`, `PreciazoWebServicesApplicationTests`).
 * **Verificación automatizada y compilación del Frontend (`preciazo-web-app`, Angular 22.2.2 + Vitest 5.0.3):** **`npm ci` exitoso, `npm test -- --watch=false` con 14/14 archivos y 35/35 pruebas aprobadas**, y `npm run build` completado sin errores (`dist/preciazo-frontend-app`).
-* **Prueba integrada en Microsoft Azure (entorno producción verificado el 29/11/2026):**
-  * **Landing Page:** `HTTP 200`, CTAs diferenciados para `role=buyer` y `role=merchant` verificados hacia `preciazo-web-app.azurewebsites.net`.
-  * **Flujo Comprador:** inicio de sesión JWT (`carlos.mendoza@preciazo.pe`), creación de lista (`POST /api/v1/shopping-lists`), agregado de ítem (`POST /items`) y verificación de persistencia tras recarga (`GET /items`).
-  * **Flujo Comerciante:** inicio de sesión JWT (`alberto.ramos@preciazo.pe`), creación de promoción (`POST /api/v1/merchant/promotions`), verificación tras recarga (`GET /promotions`) y limpieza (`DELETE`).
-  * **Fallo controlado:** credenciales inválidas retornan `HTTP 401` con contrato RFC 9457 (`ProblemDetail`).
+* **Prueba integrada en Microsoft Azure (entorno producción `v2.0.0` verificado el 29/11/2026):**
+  * **Landing Page:** `HTTP 200`, CTAs diferenciados para `role=buyer` y `role=merchant` verificados hacia `preciazo-web-app.azurewebsites.net` y aviso de vista estática en formularios.
+  * **Flujo Comprador:** inicio de sesión JWT (`comprador.tb2@preciazo.pe`), creación de lista (`POST /api/v1/shopping-lists`), agregado de ítem (`POST /items`), recarga (`GET /items`, `persisted=True`) y optimización de ruta (`POST /api/v1/routes/optimize`, `HAVERSINE_FALLBACK`, `5.3 km` / `18 min`).
+  * **Flujo Comerciante:** inicio de sesión JWT (`comerciante.tb2@preciazo.pe`), registro de tienda (*Bodega Don Alberto S.A.C.*, `PUT /api/v1/merchant/store`), alta de inventario (`POST /inventory`) y promoción (`POST /promotions`) verificada tras recarga (`GET /promotions`, `promoPersisted=True`).
+  * **Control RBAC y fallo controlado:** acceso cruzado de comprador a `/api/v1/merchant/store` rechazado con `HTTP 403`; credenciales inválidas rechazadas con `HTTP 401` bajo contrato RFC 9457 (`ProblemDetail`).
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
@@ -3210,7 +3210,7 @@ Planning 4.
 | :--- | :--- | :--- | :---: |
 | **Landing Page** | `preciazo-landing-page` (`v3.0.0`) | [https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/](https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/) | `HTTP 200` (plan `F1`) |
 | **Frontend Web Application** | `preciazo-web-app` (`v2.0.0`) | [https://preciazo-web-app.azurewebsites.net/](https://preciazo-web-app.azurewebsites.net/) | `HTTP 200` (plan `F1`) |
-| **RESTful Web Services** | `preciazo-platform` (`v1.0.0` vivo en Azure / `v2.0.0` en `main` listo para despliegue) | [https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html](https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html) | `HTTP 200` (plan `B1`, H2 persistente) |
+| **RESTful Web Services** | `preciazo-platform` (`v2.0.0` desplegado en Azure) | [https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html](https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html) | `HTTP 200` (OpenAPI `2.0.0`, plan `B1`, H2 persistente, RBAC activo) |
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
@@ -3987,12 +3987,12 @@ Application** y los servicios protegidos mediante autenticación JWT.
 **Frontend Web Application:**  
 [https://preciazo-web-app.azurewebsites.net](https://preciazo-web-app.azurewebsites.net)
 
-### Credenciales por segmento objetivo
+### Credenciales por segmento objetivo (entorno en producción Azure `v2.0.0`)
 
 | Segmento objetivo | Rol | Usuario de prueba | Correo electrónico | Contraseña | Funcionalidades principales |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Segmento 1: Comprador Independiente** | `ROLE_BUYER` | Carlos Mendoza | `carlos.mendoza@preciazo.pe` | `Preciazo2026!` | Inicio del comprador, listas de compra, comparación de precios, planificación de ruta y verificación comunitaria. |
-| **Segmento 2: Comerciante Minorista** | `ROLE_MERCHANT` | Alberto Ramos | `alberto.ramos@preciazo.pe` | `Preciazo2026!` | Panel de métricas, gestión de inventario y precios, promociones y datos del establecimiento. |
+| **Segmento 1: Comprador Independiente** | `ROLE_BUYER` | Carlos Mendoza (TB2) | `comprador.tb2@preciazo.pe` | `Preciazo2026!` | Inicio del comprador, listas de compra, comparación de precios, planificación de ruta y verificación comunitaria. |
+| **Segmento 2: Comerciante Minorista** | `ROLE_MERCHANT` | Alberto Ramos (TB2) | `comerciante.tb2@preciazo.pe` | `Preciazo2026!` | Panel de métricas, gestión de inventario y precios, promociones y datos del establecimiento (*Bodega Don Alberto S.A.C.*). |
 
 ### Escenarios sugeridos de validación
 
@@ -4001,7 +4001,7 @@ Application** y los servicios protegidos mediante autenticación JWT.
 Para comprobar la experiencia correspondiente al Comprador Independiente, se puede
 iniciar sesión utilizando la cuenta:
 
-- **Correo:** `carlos.mendoza@preciazo.pe`
+- **Correo:** `comprador.tb2@preciazo.pe`
 - **Contraseña:** `Preciazo2026!`
 
 Una vez autenticado, se recomienda validar los siguientes flujos:
@@ -4019,7 +4019,7 @@ Una vez autenticado, se recomienda validar los siguientes flujos:
 Para comprobar la experiencia correspondiente al Comerciante Minorista, se puede
 iniciar sesión utilizando la cuenta:
 
-- **Correo:** `alberto.ramos@preciazo.pe`
+- **Correo:** `comerciante.tb2@preciazo.pe`
 - **Contraseña:** `Preciazo2026!`
 
 Una vez autenticado, se recomienda validar los siguientes flujos:
@@ -4031,14 +4031,9 @@ Una vez autenticado, se recomienda validar los siguientes flujos:
 5. Registrar una nueva promoción.
 6. Consultar y actualizar los datos del establecimiento.
 
-### Cuenta técnica adicional
+### Cuentas demo restringidas a entornos locales (`demo` / `test`)
 
-La siguiente cuenta se mantiene únicamente para fines técnicos y administrativos.
-**No representa un segmento objetivo del modelo de negocio.**
-
-| Tipo de cuenta | Rol | Usuario | Correo electrónico | Contraseña | Alcance |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Administrador de Plataforma** | `ROLE_ADMIN`, `ROLE_BUYER`, `ROLE_MERCHANT` | PeruTech Admin | `admin@preciazo.pe` | `Preciazo2026!` | Acceso administrativo y validación técnica de funcionalidades protegidas. |
+Por política de seguridad (`AccountAccessPolicy` en `preciazo-platform v2.0.0`), las cuentas demo sembradas automáticamente (`carlos.mendoza@preciazo.pe`, `alberto.ramos@preciazo.pe` y `admin@preciazo.pe`) permanecen **deshabilitadas en los perfiles `cloud` y `prod`** y solo operan en ejecuciones locales con perfil `demo` o `test`. Para pruebas en producción en Azure se deben usar las credenciales TB2 indicadas arriba o registrar nuevas cuentas mediante `POST /api/v1/authentication/sign-up`.
 
 ### Consideraciones de uso
 
