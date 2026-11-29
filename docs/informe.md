@@ -4040,17 +4040,83 @@ En esta sección se documenta el **Video About-the-Team** del equipo **PeruTech*
 
 <div style="page-break-before: always;"></div>
 
+<div style="page-break-before: always;"></div>
+
 ## Anexo G — Usuarios de Prueba por Segmento Objetivo
 
-Las siguientes cuentas de prueba se siembran automáticamente al iniciar `preciazo-platform` (`ApplicationReadyEventHandler`) y permiten validar todos los flujos protegidos por JWT tanto desde la **Web Application** como desde **Swagger UI** (`POST /api/v1/authentication/sign-in`):
+Con el propósito de facilitar la evaluación funcional de **Preciazo**, se proporcionan
+cuentas de prueba correspondientes a cada uno de los segmentos objetivo definidos
+para el producto.
 
-| Segmento Objetivo | Rol IAM | Nombre Completo | Correo Electrónico | Contraseña de Prueba | Vistas / Endpoints habilitados |
+Estas cuentas permiten comprobar los flujos principales de la **Frontend Web
+Application** y los servicios protegidos mediante autenticación JWT.
+
+### Acceso a la aplicación
+
+**Frontend Web Application:**  
+[https://preciazo-web-app.azurewebsites.net](https://preciazo-web-app.azurewebsites.net)
+
+### Credenciales por segmento objetivo
+
+| Segmento objetivo | Rol | Usuario de prueba | Correo electrónico | Contraseña | Funcionalidades principales |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Segmento 1: Comprador Independiente** | `ROLE_BUYER` | Carlos Mendoza | `carlos.mendoza@preciazo.pe` | `Preciazo2026!` | `/home`, `/lists`, `/compare`, `/route`, `/verification` y endpoints `/shopping-lists`, `/routes/optimize`, `/verifications` |
-| **Segmento 2: Comerciante Minorista** | `ROLE_MERCHANT` | Alberto Ramos | `alberto.ramos@preciazo.pe` | `Preciazo2026!` | `/merchant` (Métricas, Inventario, Promociones, Datos) y endpoints `/merchant/*`, `/analytics/merchant-summary` |
-| **Administrador de Plataforma** | `ROLE_ADMIN`, `ROLE_BUYER`, `ROLE_MERCHANT` | PeruTech Admin | `admin@preciazo.pe` | `Preciazo2026!` | Acceso completo a ambos portales y consulta de directorio `/api/v1/users` |
+| **Segmento 1: Comprador Independiente** | `ROLE_BUYER` | Carlos Mendoza | `carlos.mendoza@preciazo.pe` | `Preciazo2026!` | Inicio del comprador, listas de compra, comparación de precios, planificación de ruta y verificación comunitaria. |
+| **Segmento 2: Comerciante Minorista** | `ROLE_MERCHANT` | Alberto Ramos | `alberto.ramos@preciazo.pe` | `Preciazo2026!` | Panel de métricas, gestión de inventario y precios, promociones y datos del establecimiento. |
 
-<div style="page-break-before: always;"></div>
+### Escenarios sugeridos de validación
+
+#### Segmento 1 — Comprador Independiente
+
+Para comprobar la experiencia correspondiente al Comprador Independiente, se puede
+iniciar sesión utilizando la cuenta:
+
+- **Correo:** `carlos.mendoza@preciazo.pe`
+- **Contraseña:** `Preciazo2026!`
+
+Una vez autenticado, se recomienda validar los siguientes flujos:
+
+1. Consultar la página de inicio del comprador.
+2. Crear o consultar una lista de compras.
+3. Agregar productos a una lista.
+4. Definir o modificar el presupuesto disponible.
+5. Comparar precios entre diferentes establecimientos.
+6. Consultar la ruta sugerida para realizar la compra.
+7. Participar en la verificación comunitaria de precios.
+
+#### Segmento 2 — Comerciante Minorista
+
+Para comprobar la experiencia correspondiente al Comerciante Minorista, se puede
+iniciar sesión utilizando la cuenta:
+
+- **Correo:** `alberto.ramos@preciazo.pe`
+- **Contraseña:** `Preciazo2026!`
+
+Una vez autenticado, se recomienda validar los siguientes flujos:
+
+1. Consultar el panel de métricas del establecimiento.
+2. Revisar el inventario registrado.
+3. Actualizar precios y disponibilidad de productos.
+4. Consultar y gestionar promociones.
+5. Registrar una nueva promoción.
+6. Consultar y actualizar los datos del establecimiento.
+
+### Cuenta técnica adicional
+
+La siguiente cuenta se mantiene únicamente para fines técnicos y administrativos.
+**No representa un segmento objetivo del modelo de negocio.**
+
+| Tipo de cuenta | Rol | Usuario | Correo electrónico | Contraseña | Alcance |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Administrador de Plataforma** | `ROLE_ADMIN`, `ROLE_BUYER`, `ROLE_MERCHANT` | PeruTech Admin | `admin@preciazo.pe` | `Preciazo2026!` | Acceso administrativo y validación técnica de funcionalidades protegidas. |
+
+### Consideraciones de uso
+
+Las credenciales presentadas corresponden exclusivamente a cuentas de prueba
+destinadas a demostración y evaluación académica.
+
+Los usuarios de prueba permiten comprobar la separación de funcionalidades por rol
+y verificar que cada segmento objetivo acceda únicamente a los flujos correspondientes
+a su experiencia dentro de Preciazo.
 
 ## Anexo H — Videos de Exposiciones
 
