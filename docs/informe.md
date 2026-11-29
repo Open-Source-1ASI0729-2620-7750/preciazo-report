@@ -2644,6 +2644,7 @@ Se presentan los entornos y herramientas seleccionadas para las fases de gestió
 | Herramienta / Plataforma | Propósito | Enlace / Ruta de Acceso |
 | :--- | :--- | :--- |
 | **GitHub Pages** | Alojamiento e integración continua nativa para el despliegue del sitio web estático de la Landing Page. | [https://pages.github.com](https://pages.github.com) |
+| **Microsoft Azure – Azure Static Web Apps** | AAlojamiento y despliegue de la Landing Page y la aplicación frontend mediante servicios cloud de Azure. | [https://azure.microsoft.com/es-mx/pricing/purchase-options/azure-account/search/?ef_id=_k_CjwKCAiAt6_YBhA7EiwAeGntHHgHyZ3AwMNu7LOOqlPafXBbWtI8hosp-k9PtakC1y5rNdwlaKJvsRoCFucQAvD_BwE_k_&OCID=AIDcmm5onu3ka9_SEM__k_CjwKCAiAt6_YBhA7EiwAeGntHHgHyZ3AwMNu7LOOqlPafXBbWtI8hosp-k9PtakC1y5rNdwlaKJvsRoCFucQAvD_BwE_k_&gad_source=1&gad_campaignid=23501189733&gbraid=0AAAAADcJh_uNsxirtIFHfxn7yO7nqy-3W&gclid=CjwKCAiAt6_YBhA7EiwAeGntHHgHyZ3AwMNu7LOOqlPafXBbWtI8hosp-k9PtakC1y5rNdwlaKJvsRoCFucQAvD_BwE](https://azure.microsoft.com/es-mx/pricing/purchase-options/azure-account/search/?ef_id=_k_CjwKCAiAt6_YBhA7EiwAeGntHHgHyZ3AwMNu7LOOqlPafXBbWtI8hosp-k9PtakC1y5rNdwlaKJvsRoCFucQAvD_BwE_k_&OCID=AIDcmm5onu3ka9_SEM__k_CjwKCAiAt6_YBhA7EiwAeGntHHgHyZ3AwMNu7LOOqlPafXBbWtI8hosp-k9PtakC1y5rNdwlaKJvsRoCFucQAvD_BwE_k_&gad_source=1&gad_campaignid=23501189733&gbraid=0AAAAADcJh_uNsxirtIFHfxn7yO7nqy-3W&gclid=CjwKCAiAt6_YBhA7EiwAeGntHHgHyZ3AwMNu7LOOqlPafXBbWtI8hosp-k9PtakC1y5rNdwlaKJvsRoCFucQAvD_BwE) |
 
 <br>
 
@@ -2703,7 +2704,7 @@ Se establecen guías de estilo oficiales para asegurar la consistencia, legibili
 
 ### 5.1.4. Software Deployment Configuration
 
-El sitio web de la Landing Page se despliega mediante el servicio **GitHub Pages**, aprovechando la infraestructura nativa de GitHub para servir archivos estáticos directamente desde el repositorio del proyecto.
+Los artefactos web de Preciazo se despliegan mediante servicios de Microsoft Azure, utilizando Azure Static Web Apps para el alojamiento de la Landing Page y la aplicación frontend, y Azure App Service para la publicación de los servicios RESTful del backend. La configuración de despliegue contempla la automatización de la publicación de los artefactos a partir de los repositorios de código fuente y los flujos de integración establecidos para el proyecto.
 
 **Tabla de Configuración de Despliegue**
 
@@ -2713,11 +2714,11 @@ El sitio web de la Landing Page se despliega mediante el servicio **GitHub Pages
 | **Frontend Web Application** | Azure Static Web Apps | Compilación de producción en Angular vía GitHub Actions desde `main` | [https://purple-sand-0df2c4410.6.azurestaticapps.net](https://purple-sand-0df2c4410.6.azurestaticapps.net) |
 | **RESTful Web Services** | Azure App Service (Linux / Java 25) | Empaquetado Maven (`.jar`) y publicación en el grupo de recursos `rg-preciazo` | [https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net](https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net) |
 
-#### Flujo de Configuración en GitHub Pages:
-1. **Habilitación del Servicio**: Acceso a la configuración del repositorio (*Settings > Pages*) en `preciazo-landing-page`.
-2. **Selección de Rama Fuente (Source)**: Definición de la rama `main` y directorio `/root` como origen del despliegue público.
-3. **Automatización del Despliegue**: Integración mediante GitHub Actions para compilar y publicar automáticamente los cambios tras cada merge confirmado.
-4. **Configuración de Seguridad**: Habilitación forzada del protocolo criptográfico seguro HTTPS para proteger la navegación de los visitantes.
+#### Flujo de Configuración en Azure:
+1. **Landing Page**: Publicación del sitio web estático mediante el servicio de alojamiento configurado en Microsoft Azure..
+2. **Frontend Web Application**: Compilación y publicación de la aplicación Angular mediante Azure Static Web Apps, integrando el flujo de despliegue asociado al repositorio del proyecto.
+3. **RESTful Web Services**: Publicación del backend desarrollado en Spring Boot mediante Azure App Service, permitiendo el acceso a los endpoints expuestos por la plataforma.
+4. **Acceso seguro**: Utilización de conexiones HTTPS en los endpoints y aplicaciones desplegados, conforme a la configuración de los servicios cloud utilizados.
 
 ## 5.2. Landing Page, Services & Applications Implementation
 
