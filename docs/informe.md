@@ -2910,7 +2910,7 @@ Durante el Sprint 2, los avances en el informe y el código fuente se registraro
 
 * **Repositorio de Reporte e Informe:** [https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-report](https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-report)
 * **Repositorio de la Plataforma Web / Frontend (preciazo-web-app):** [https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-web-app](https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-web-app) 
-* **Repositorio de la Landing Page (PeruTech-Landing-Page):** [https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-landing-page](https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-landing-page)
+* **Repositorio de la Landing Page (preciazo-landing-page):** [https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-landing-page](https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-landing-page)
 
 | Integrante (Usuario Git) | Hash de Commit | Mensaje de Confirmación | Descripción del Aporte Técnico |
 | :--- | :---: | :--- | :--- |
@@ -3098,7 +3098,7 @@ El Sprint 4 corresponde al entregable final (**TB2 — Release Review**), enfoca
 | **Time** | 07:00 PM (GMT -5) |
 | **Location** | Reunión virtual síncrona vía Google Meet |
 | **Prepared By** | Casós Torre, Miguel André |
-| **Attendees (to planning meeting)** | Becerra Durand, Sebastian Uriel / Capillo Lema, Mía Valentina / Casós Torre, Miguel André / Miranda Romero, Sergio Luis / Pardo Chumpitazi, Kevin Patrick |
+| **Attendees (to planning meeting)** | Becerra Durand, Sebastian Uriel / Capillo Lema, Mía Valentina / Casós Torre, Miguel André|
 | **Sprint 3 Review Summary** | Se validó el arranque del backend Spring Boot y el primer flujo de listas de compra; el docente observó la necesidad de completar IAM/JWT, exponer el resto de contextos en el API, sacar nuevas versiones de Landing Page y Web App integradas, y subsanar Carátula, Hypothesis Statements en español, C4 por Bounded Context, Sprint Goals/Backlogs y Anexos. |
 | **Sprint 3 Retrospective Summary** | Se acordó alinear cada Bounded Context al patrón DDD/CQRS de *Learning Center Platform*, exigir tareas de 4 a 8 horas en el backlog y verificar cada entrega mediante pruebas automatizadas (`mvnw clean verify` y `ng build`). |
 | **Sprint 4 Goal** | **Nuestro enfoque está en** entregar la experiencia integrada de extremo a extremo de Preciazo para que compradores y comerciantes operen con cuentas reales, comparación de precios, rutas optimizadas y gestión comercial en producción.<br>**Creemos que entrega** ahorro verificable en la canasta básica, rutas realistas en Lima Metropolitana y control ágil de inventario y promociones **a** compradores independientes y comerciantes minoristas.<br>**Esto se confirmará cuando** un usuario pueda ingresar desde la Landing Page bilingüe hacia la aplicación web, autenticarse con su rol de segmento, gestionar listas con presupuesto, comparar canastas, optimizar rutas con OSRM y administrar su tienda conectándose al API RESTful documentado. |
@@ -3109,11 +3109,9 @@ El Sprint 4 corresponde al entregable final (**TB2 — Release Review**), enfoca
 
 | Team Member (Last Name, First Name) | GitHub Username | IAM & Backend API (7 BCs) | Frontend HTTP & i18n | Landing v3.0.0 & CTAs | C4, Report & Releases |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Casós Torre, Miguel André** | `mcasos` | **L** | C | C | **L** |
-| **Pardo Chumpitazi, Kevin Patrick** | `Kevinyin11` | C | **L** | C | C |
-| **Miranda Romero, Sergio Luis** | `dym4njiroo` | C | C | **L** | C |
-| **Becerra Durand, Sebastian Uriel** | `sebasdev28` | C | C | C | C |
-| **Capillo Lema, Mía Valentina** | `MiaCL-5` | C | C | C | C |
+| **Casós Torre, Miguel André** | `mcasos` | **L** | C | C | **L** |`Kevinyin11` | C | **L** | C | C |
+| **Becerra Durand, Sebastian Uriel** | `sebasdev28` | C | C | **L** | C |
+| **Capillo Lema, Mía Valentina** | `MiaCL-5` | C | **L** | C | C |
 
 #### 5.2.4.3. Sprint Backlog 4
 
