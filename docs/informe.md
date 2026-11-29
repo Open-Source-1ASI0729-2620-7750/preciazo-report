@@ -2710,8 +2710,8 @@ El sitio web de la Landing Page se despliega mediante el servicio **GitHub Pages
 | Componente | Plataforma Cloud / Hosting | Estrategia de Despliegue | URL Oficial |
 | :--- | :--- | :--- | :--- |
 | **Landing Page** | Azure Static Web Apps / GitHub Pages | Despliegue continuo automatizado desde la rama `main` | [https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/](https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/) |
-| **Frontend Web Application** | Azure Static Web Apps | Compilación de producción en Angular vía GitHub Actions desde `main` | [https://purple-sand-0df2c4410.6.azurestaticapps.net](https://purple-sand-0df2c4410.6.azurestaticapps.net) |
-| **RESTful Web Services** | Azure App Service (Linux / Java 25) | Empaquetado Maven (`.jar`) y publicación en el grupo de recursos `rg-preciazo` | [https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net](https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net) |
+| **Frontend Web Application** | Azure Static Web Apps | Compilación de producción en Angular vía GitHub Actions desde `main` | [https://preciazo-web-app.azurewebsites.net](https://preciazo-web-app.azurewebsites.net) |
+| **RESTful Web Services** | Azure App Service (Linux / Java 25) | Empaquetado Maven (`.jar`) y publicación en el grupo de recursos `rg-preciazo` | [https://preciazo-platform-api.azurewebsites.net](https://preciazo-platform-api.azurewebsites.net) |
 
 #### Flujo de Configuración en GitHub Pages:
 1. **Habilitación del Servicio**: Acceso a la configuración del repositorio (*Settings > Pages*) en `preciazo-landing-page`.
@@ -2943,7 +2943,7 @@ Al tratarse de un sprint enfocado en la maquetación frontend de las vistas para
 Los artefactos del proyecto se encuentran desplegados y funcionando correctamente en sus respectivos entornos de producción:
 
 * **Landing Page (Azure Static Web Apps):** [https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/](https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/)
-* **Plataforma Web / Frontend (Azure Static Web Apps):** [https://purple-sand-0df2c4410.6.azurestaticapps.net](https://purple-sand-0df2c4410.6.azurestaticapps.net)
+* **Plataforma Web / Frontend (Azure Static Web Apps):** [https://preciazo-web-app.azurewebsites.net](https://preciazo-web-app.azurewebsites.net)
 
 Se realizó una auditoría con la herramienta **Google Lighthouse** sobre la plataforma desplegada en Azure Static Web Apps para verificar el cumplimiento de los estándares de rendimiento y calidad:
 
@@ -3035,7 +3035,7 @@ Durante el Sprint 3 se implementó el servidor backend en el repositorio `precia
 
 En este sprint se verificó la ejecución integrada de la experiencia web de **Preciazo**, comprobando el flujo desde la Landing Page hacia las vistas de autenticación y registro, la conmutación dinámica de idioma (Inglés `en_US` por defecto y Español `es_419`), la gestión de listas de compras con presupuesto límite, el comparador multiestablecimiento y el panel administrativo para comerciantes minoristas.
 
-* **Enlace a la Aplicación Web en Ejecución (Azure Static Web Apps):** [https://purple-sand-0df2c4410.6.azurestaticapps.net](https://purple-sand-0df2c4410.6.azurestaticapps.net)
+* **Enlace a la Aplicación Web en Ejecución (Azure Static Web Apps):** [https://preciazo-web-app.azurewebsites.net](https://preciazo-web-app.azurewebsites.net)
 * **Enlace al Video de Demostración de Navegación (Microsoft Stream):** [Ver Demostración de Navegación en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQCEOW9isi3LT7sIUmtoPLwAASmuwYzj-IDSyuesd5m1h3s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=0Pq9Zi)
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
@@ -3043,7 +3043,7 @@ En este sprint se verificó la ejecución integrada de la experiencia web de **P
 Los servicios web RESTful desarrollados en `preciazo-platform` se encuentran documentados bajo la especificación **OpenAPI 3.1** mediante **Swagger UI**, permitiendo probar cada endpoint con cargas útiles JSON de muestra y verificar los códigos de estado HTTP:
 
 * **Repositorio de Web Services:** [https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-platform](https://github.com/Open-Source-1ASI0729-2620-7750/preciazo-platform)
-* **URL de Documentación OpenAPI / Swagger UI:** [https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net/swagger-ui/index.html](https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net/swagger-ui/index.html)
+* **URL de Documentación OpenAPI / Swagger UI:** [https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html](https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html)
 
 <div align="center">
   <img src="../assets/backend.png" alt="Documentación interactiva en Swagger UI" width="850">
@@ -3074,9 +3074,9 @@ Los servicios web RESTful desarrollados en `preciazo-platform` se encuentran doc
 Durante el Sprint 3 se configuró y verificó el despliegue de los tres productos digitales que conforman la solución **Preciazo** en **Microsoft Azure** (grupo de recursos `rg-preciazo`):
 
 * **Landing Page (Azure Static Web Apps):** [https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/](https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/)
-* **Frontend Web Application (Azure Static Web Apps):** [https://purple-sand-0df2c4410.6.azurestaticapps.net](https://purple-sand-0df2c4410.6.azurestaticapps.net)
-* **RESTful Web Services (Azure App Service):** [https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net](https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net)
-* **Swagger UI en Producción (Azure App Service):** [https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net/swagger-ui/index.html](https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net/swagger-ui/index.html)
+* **Frontend Web Application (Azure Static Web Apps):** [https://preciazo-web-app.azurewebsites.net](https://preciazo-web-app.azurewebsites.net)
+* **RESTful Web Services (Azure App Service):** [https://preciazo-platform-api.azurewebsites.net](https://preciazo-platform-api.azurewebsites.net)
+* **Swagger UI en Producción (Azure App Service):** [https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html](https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html)
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
@@ -4020,8 +4020,8 @@ En esta sección se documenta el **Video About-the-Team** del equipo **PeruTech*
   * *Sprint 3 Backlog Board:* [https://trello.com/b/IpWFADMg/preciazo-sprint-3](https://trello.com/b/IpWFADMg/preciazo-sprint-3)
 * **Anexo F — Entornos Desplegados en Producción (Microsoft Azure):**
   * *Landing Page:* [https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/](https://preciazo-landing-btabfbeqbrg3cjbc.westus-01.azurewebsites.net/)
-  * *Frontend Web Application:* [https://purple-sand-0df2c4410.6.azurestaticapps.net](https://purple-sand-0df2c4410.6.azurestaticapps.net)
-  * *RESTful Web Services (Swagger UI):* [https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net/swagger-ui/index.html](https://preciazo-web-services-dubhfubzcmb9b3dq.westus3-01.azurewebsites.net/swagger-ui/index.html)
+  * *Frontend Web Application:* [https://preciazo-web-app.azurewebsites.net](https://preciazo-web-app.azurewebsites.net)
+  * *RESTful Web Services (Swagger UI):* [https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html](https://preciazo-platform-api.azurewebsites.net/swagger-ui/index.html)
 
 <div style="page-break-before: always;"></div>
 
