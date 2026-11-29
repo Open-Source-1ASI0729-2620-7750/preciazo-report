@@ -16,7 +16,5 @@ Repositorio oficial del informe técnico, artefactos UX/UI y diagramas de arquit
 
 ## Equipo PeruTech
 - Capillo Lema, Mía Valentina (`U20241C101`)
-- Pardo Chumpitazi, Kevin Patrick (`U20221A525`)
 - Becerra Durand, Sebastian Uriel (`U20221B756`)
-- Miranda Romero, Sergio Luis (`U20231B331`)
 - Casós Torre, Miguel André (`U202124030`)

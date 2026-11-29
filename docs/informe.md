@@ -38,16 +38,8 @@
         <td style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Capillo Lema, Mía Valentina</td>
       </tr>
       <tr style="border: none !important; background: transparent !important;">
-        <td style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">U20221A525</td>
-        <td style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Pardo Chumpitazi, Kevin Patrick</td>
-      </tr>
-      <tr style="border: none !important; background: transparent !important;">
         <td style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">U20221B756</td>
         <td style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Becerra Durand, Sebastian Uriel</td>
-      </tr>
-      <tr style="border: none !important; background: transparent !important;">
-        <td style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">U20231B331</td>
-        <td style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Miranda Romero, Sergio Luis</td>
       </tr>
       <tr style="border: none !important; background: transparent !important;">
         <td style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">U202124030</td>
@@ -4124,5 +4116,5 @@ a su experiencia dentro de Preciazo.
 | **AV1** | Exposición Avance 1 — Needfinding, Diseño UX y Landing Page | *Adjuntar enlace privado de Microsoft Stream (AV1)* |
 | **TB1** | Exposición Trabajo Parcial 1 — Frontend Web App y Landing Page v2 | *Adjuntar enlace privado de Microsoft Stream (TB1)* |
 | **AV2** | Exposición Avance 2 — RESTful Web Services, Validación Heurística y About the Product | [Ver video de navegación en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQCEOW9isi3LT7sIUmtoPLwAASmuwYzj-IDSyuesd5m1h3s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=0Pq9Zi) |
-| **TB2** | Exposición Final — Solución Integrada Full-Stack Preciazo (Release Review) | *Adjuntar enlace privado de Microsoft Stream (TB2)* |
-
+| **TB2** | Video About The Product | *[upc-pre-202620-1asi0729-7750-perutech-about-the-product-sprint-4.mp4](https://youtu.be/daIbHZxANSA)* |
+| **TB2** | Video About The Team | *[upc-pre-202620-1asi0729-7750-perutech-about-the-team-sprint-4.mp4](https://youtu.be/MHOhO8lf4zI)* |
