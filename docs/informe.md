@@ -1,5 +1,5 @@
 <div align="center">
-
+<br>
   <img src="../assets/upc-logo.png" alt="UPC Logo" width="120"/>
 
   <br><br>
@@ -3119,18 +3119,33 @@ El Sprint 4 corresponde al entregable final (**TB2 — Release Review**), enfoca
 | Sprint # | Sprint 4 | | | | | | |
 | :--- | :--- | :---: | :--- | :--- | :---: | :--- | :---: |
 | **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status (To-Do / In-Process / To-Review / Done)** |
-| **US06** | Autenticación segura por segmento | T01 | Dominio y persistencia IAM | Implementación de agregados `User`/`Role`, adaptadores JPA y hashing `BCrypt` en `iam`. | 6 | Casós Torre, Miguel André | Done |
-| **US06** | Autenticación segura por segmento | T02 | Filtro JWT, CORS y seeding | Implementación de `JwtTokenService`, `BearerAuthorizationRequestFilter`, CORS y sembrado de cuentas demo. | 6 | Casós Torre, Miguel André | Done |
-| **US09 / US10** | Ítems y presupuesto de lista | T03 | Endpoints de ítems y presupuesto | Implementación de CRUD `/items` y `GET/PATCH /budget` con validación de propietario JWT. | 5 | Casós Torre, Miguel André | Done |
-| **US09 / US10** | Ítems y presupuesto de lista | T04 | Integración de Mis Listas en Angular | Conexión de `Lists` a `PreciazoApiService` con persistencia de presupuesto e ítems. | 5 | Pardo Chumpitazi, Kevin Patrick | Done |
-| **US13 / US19** | Comparador y rutas OSRM | T05 | API de Catálogo y Comparador | Exposición de `/api/v1/catalog/products`, `/stores`, `/deals` y `/compare`. | 6 | Casós Torre, Miguel André | Done |
-| **US13 / US19** | Comparador y rutas OSRM | T06 | Integración externa OSRM | Implementación de `OsrmRoutingClient` y `POST /api/v1/routes/optimize` con fallback Haversine. | 5 | Casós Torre, Miguel André | Done |
-| **US21 / US27** | Portal del Comerciante y Verificación | T07 | APIs Merchant, Verification y Analytics | Exposición de `/api/v1/merchant/*`, `/api/v1/verifications/*` y `/api/v1/analytics/merchant-summary`. | 6 | Becerra Durand, Sebastian Uriel | Done |
-| **US21 / US27** | Portal del Comerciante y Verificación | T08 | Integración Frontend, i18n y T&C | Integración de `HttpClient`, `authInterceptor`, i18n (`en_US`/`es_419`), ARIA y Términos ACM/IEEE-CIP. | 6 | Pardo Chumpitazi, Kevin Patrick | Done |
-| **US01 / US02** | Nueva versión de Landing Page | T09 | Soporte bilingüe y CTAs a Web App | Actualización de `preciazo-landing-page` a `en_US` por defecto, toggle `es_419` y CTAs por segmento. | 5 | Miranda Romero, Sergio Luis | Done |
-| **US01 / US02** | Nueva versión de Landing Page | T10 | Videos incrustados y Términos | Inserción de sección de videos YouTube y modal accesible de Términos y Condiciones. | 4 | Capillo Lema, Mía Valentina | Done |
-| **TS07** | Pruebas automatizadas y QA | T11 | Suite E2E Backend y build Angular | Implementación de `PreciazoEndToEndApiTest` (30 pruebas en Java 27) y verificación `ng build`. | 5 | Casós Torre, Miguel André | Done |
-| **TS07** | Pruebas automatizadas y QA | T12 | Subsanación integral del Informe y C4 | Corrección de Carátula, hipótesis en español, 7 diagramas C4 por contexto y Anexos. | 5 | Casós Torre, Miguel André | Done |
+| **US06** | Autenticación y acceso | T01 | Dominio y persistencia IAM | Implementación de usuarios, roles, persistencia JPA y almacenamiento seguro de contraseñas mediante BCrypt. | 6 | Casós Torre, Miguel André | Done |
+| **US06** | Autenticación y acceso | T02 | Autenticación JWT y control de acceso | Implementación de emisión y validación de JWT, filtro Bearer, configuración CORS y cuentas de prueba por segmento. | 6 | Casós Torre, Miguel André | Done |
+| **US09** | Agregado de ítems a la lista | T03 | API para gestión de ítems | Implementación de operaciones para agregar, actualizar y eliminar productos asociados a una lista de compras. | 5 | Casós Torre, Miguel André | Done |
+| **US09** | Agregado de ítems a la lista | T04 | Integración de ítems en Angular | Conexión de la vista Mis Listas con los endpoints REST para persistir los productos agregados por el comprador. | 5 | Pardo Chumpitazi, Kevin Patrick | Done |
+| **US10** | Fijación de presupuesto límite | T05 | API para presupuesto de lista | Implementación de consulta y actualización del presupuesto límite con validación de montos y propietario autenticado. | 5 | Casós Torre, Miguel André | Done |
+| **US10** | Fijación de presupuesto límite | T06 | Integración de presupuesto en Frontend | Conexión del presupuesto de la lista con el API y actualización de la interfaz según el valor persistido. | 4 | Pardo Chumpitazi, Kevin Patrick | Done |
+| **US13** | Comparativa multiestablecimiento | T07 | API de catálogo y comparación | Implementación de consultas de productos, establecimientos, ofertas y comparación del costo total de la canasta. | 6 | Casós Torre, Miguel André | Done |
+| **US13** | Comparativa multiestablecimiento | T08 | Integración de comparación en Angular | Conexión de la vista Comparar Precios con el servicio REST y presentación de resultados por establecimiento. | 5 | Pardo Chumpitazi, Kevin Patrick | Done |
+| **US14** | Cálculo de ruta de compra eficiente | T09 | Integración del servicio externo OSRM | Implementación de `OsrmRoutingClient` y del endpoint de optimización de rutas con alternativa de cálculo Haversine. | 5 | Casós Torre, Miguel André | Done |
+| **US14** | Cálculo de ruta de compra eficiente | T10 | Integración de ruta en Frontend | Conexión de la vista Ruta con el servicio de optimización y presentación de las paradas resultantes. | 5 | Pardo Chumpitazi, Kevin Patrick | Done |
+| **US21** | Registro y afiliación de tienda | T11 | API de perfil del establecimiento | Implementación de consulta y actualización de la información asociada al establecimiento del comerciante autenticado. | 6 | Becerra Durand, Sebastian Uriel | Done |
+| **US21** | Registro y afiliación de tienda | T12 | Integración de datos del establecimiento | Conexión de la vista Datos de Tienda con el API de Merchant Management para consultar y actualizar información comercial. | 5 | Pardo Chumpitazi, Kevin Patrick | Done |
+| **US27** | Panel de rendimiento comercial | T13 | API de métricas del comerciante | Implementación del endpoint de resumen analítico para consultar métricas asociadas al establecimiento. | 6 | Becerra Durand, Sebastian Uriel | Done |
+| **US27** | Panel de rendimiento comercial | T14 | Integración del Dashboard comercial | Conexión del panel de métricas con el API de Analytics and Engagement y presentación de indicadores del establecimiento. | 5 | Pardo Chumpitazi, Kevin Patrick | Done |
+| **US01** | Landing: Propuesta de valor | T15 | Actualización bilingüe de propuesta de valor | Actualización de contenidos de la Landing Page utilizando inglés `en_US` por defecto y español `es_419` como idioma alternativo. | 5 | Miranda Romero, Sergio Luis | Done |
+| **US01** | Landing: Propuesta de valor | T16 | Validación visual y accesibilidad de Landing | Revisión de contenido, adaptabilidad, atributos ARIA y consistencia de la nueva versión de la Landing Page. | 4 | Capillo Lema, Mía Valentina | Done |
+| **US02** | Landing: Segmentos objetivo | T17 | CTAs diferenciados por segmento | Actualización de los llamados a la acción para Comprador Independiente y Comerciante Minorista con redirección hacia la aplicación web. | 5 | Miranda Romero, Sergio Luis | Done |
+| **US02** | Landing: Segmentos objetivo | T18 | Validación de navegación por segmento | Verificación del flujo desde cada perfil de la Landing Page hacia la experiencia correspondiente en la aplicación web. | 4 | Capillo Lema, Mía Valentina | Done |
+
+Las User Stories seleccionadas para el Sprint 4 fueron descompuestas individualmente
+en Engineering Tasks con estimaciones comprendidas entre 4 y 6 horas. Esta
+descomposición permite identificar de manera explícita el trabajo necesario para
+completar cada historia y facilita su seguimiento durante la iteración.
+
+Las historias incluidas en el Sprint corresponden a **34 Story Points**, manteniendo
+consistencia con la velocidad y la suma de Story Points establecidas durante el Sprint
+Planning 4.
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
