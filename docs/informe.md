@@ -1,6 +1,7 @@
-<div align="center">
+
+<div align="center" style="text-align: center;">
 <br>
-  <img src="../assets/upc-logo.png" alt="UPC Logo" width="120"/>
+  <img src="../assets/upc-logo.png" alt="UPC Logo" width="80"/>
 
   <br><br>
 
@@ -25,28 +26,30 @@
 
   <h4><strong>Integrantes</strong></h4>
 
-  <table align="center" style="margin: 0 auto; border: none !important; border-collapse: collapse !important; background: transparent !important;">
-    <thead>
-      <tr style="border: none !important; background: transparent !important;">
-        <th style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">Código</th>
-        <th style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Apellidos y Nombres</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border: none !important; background: transparent !important;">
-        <td style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">U20241C101</td>
-        <td style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Capillo Lema, Mía Valentina</td>
-      </tr>
-      <tr style="border: none !important; background: transparent !important;">
-        <td style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">U20221B756</td>
-        <td style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Becerra Durand, Sebastian Uriel</td>
-      </tr>
-      <tr style="border: none !important; background: transparent !important;">
-        <td style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">U202124030</td>
-        <td style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Casós Torre, Miguel André</td>
-      </tr>
-    </tbody>
-  </table>
+  <div align="center" style="text-align: center;">
+    <table align="center" style="margin-left: auto; margin-right: auto; border: none !important; border-collapse: collapse !important; background: transparent !important; display: inline-table;">
+      <thead>
+        <tr style="border: none !important; background: transparent !important;">
+          <th style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">Código</th>
+          <th style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Apellidos y Nombres</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border: none !important; background: transparent !important;">
+          <td style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">U20241C101</td>
+          <td style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Capillo Lema, Mía Valentina</td>
+        </tr>
+        <tr style="border: none !important; background: transparent !important;">
+          <td style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">U20221B756</td>
+          <td style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Becerra Durand, Sebastian Uriel</td>
+        </tr>
+        <tr style="border: none !important; background: transparent !important;">
+          <td style="text-align: left; padding: 4px 30px 4px 0; border: none !important; background: transparent !important;">U202124030</td>
+          <td style="text-align: left; padding: 4px 0; border: none !important; background: transparent !important;">Casós Torre, Miguel André</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
 
   <br><br>
 
@@ -55,6 +58,7 @@
 </div>
 
 <div style="page-break-after: always;"></div>
+
 
 ---
 
